@@ -1,0 +1,2884 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Teleportz Catalogue</title>
+  <link rel="stylesheet" href="style.css" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400&family=DM+Sans:wght@300;400;500;600&display=swap" rel="stylesheet" />
+  <script>
+    // Close mobile navigation when clicking on navigation links
+    document.addEventListener('DOMContentLoaded', function() {
+      const mobileNavLinks = document.querySelectorAll('.mobile-nav-link');
+      const menuToggle = document.getElementById('menu-toggle');
+      
+      mobileNavLinks.forEach(link => {
+        link.addEventListener('click', function(e) {
+          // Close the mobile navigation
+          menuToggle.checked = false;
+          
+          // Smooth scroll to the target section
+          const targetId = this.getAttribute('href');
+          if (targetId && targetId.startsWith('#')) {
+            const targetElement = document.querySelector(targetId);
+            if (targetElement) {
+              e.preventDefault();
+              targetElement.scrollIntoView({
+                behavior: 'smooth',
+                block: 'start'
+              });
+            }
+          }
+        });
+      });
+    });
+  </script>
+</head>
+<body>
+
+  <!-- ========== HEADER ========== -->
+  <header class="site-header">
+    <div class="header-inner">
+      <a href="#home" class="logo">
+        <img src="logo.png" alt="Teleportz Logo" class="logo-img">
+      </a>
+<h1 class="headline">
+        Teleportz Catalogue
+    </h1>
+    
+      <nav class="main-nav">
+        <a href="#home" class="nav-link active">Home</a>
+        <a href="#categories" class="nav-link">Categories</a>
+        <a href="#textile-products" class="nav-link" data-category-target="textile-products">Products</a>
+        <a href="#cart" class="nav-link">Cart <span class="cart-badge">3</span></a>
+      </nav>
+
+      <div class="header-search">
+        <div class="search-wrap">
+          <svg class="search-icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><circle cx="11" cy="11" r="8"/><line x1="21" y1="21" x2="16.65" y2="16.65"/></svg>
+          <input type="text" class="search-input" placeholder="Search products..." />
+          <div class="search-suggestions"></div>
+        </div>
+      </div>
+
+      </div>
+
+    <!-- Mobile hamburger (CSS only toggle via checkbox) -->
+    <input type="checkbox" id="menu-toggle" class="menu-toggle-input" />
+    <label class="hamburger" for="menu-toggle">
+      <span></span><span></span><span></span>
+    </label>
+
+    <!-- Mobile Nav -->
+    <div class="mobile-nav">
+      <a href="#home" class="mobile-nav-link">Home</a>
+      <a href="#categories" class="mobile-nav-link">Categories</a>
+      <a href="#textile-products" class="mobile-nav-link" data-category-target="textile-products">Products</a>
+      <a href="#cart" class="mobile-nav-link">Cart</a>
+      <div class="mobile-search">
+        <svg class="search-icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><circle cx="11" cy="11" r="8"/><line x1="21" y1="21" x2="16.65" y2="16.65"/></svg>
+        <input type="text" class="search-input" placeholder="Search products..." />
+        <div class="search-suggestions"></div>
+      </div>
+    </div>
+  </header>
+
+  <!-- ========== HERO ========== -->
+  <section class="hero" id="home">
+    <div class="hero-bg">
+      <img src="https://images.unsplash.com/photo-1607082348824-0a96f2a4b9da?w=1600&q=80" alt="Hero" class="hero-img" />
+      <div class="hero-overlay"></div>
+    </div>
+    <div class="hero-content">
+      <p class="hero-eyebrow">New Collection · 2026</p>
+      <h1 class="hero-title">Quality Products <br /><em>You Can Trust</em></h1>
+      <p class="hero-subtitle">Discover handpicked products from the world's finest makers — delivered to your door.</p>
+      <div class="hero-actions">
+        <a href="#categories" class="btn btn-primary">View Catalogue</a>
+        
+      </div>
+    </div>
+    <div class="hero-scroll-hint">
+      <span>Scroll</span>
+      <div class="scroll-line"></div>
+    </div>
+  </section>
+
+  <!-- ========== MARQUEE STRIP ========== -->
+  <div class="marquee-strip">
+    <div class="marquee-track">
+      <span>Shop More, Get It Delivered Faster</span>
+      <span class="dot">✦</span>
+      <span>New Arrivals Every Week</span>
+      <span class="dot">✦</span>
+      <span>Order Now Before It’s Gone!</span>
+      <span class="dot">✦</span>
+      <span>Easy Returns within 30 Days</span>
+      <span class="dot">✦</span>
+      <span>Shop More, Get It Delivered Faster</span>
+      <span class="dot">✦</span>
+      <span>New Arrivals Every Week</span>
+      <span class="dot">✦</span>
+      <span>Order Now Before It’s Gone!</span>
+      <span class="dot">✦</span>
+      <span>Easy Returns within 30 Days</span>
+      <span class="dot">✦</span>
+    </div>
+  </div>
+
+  <!-- ========== CATEGORIES ========== -->
+  <section class="section categories-section" id="categories">
+    <div class="container">
+      <div class="section-head">
+        <p class="section-label">Browse by</p>
+        <h2 class="section-title">Categories</h2>
+        <p class="section-desc">From everyday essentials to luxury picks — find everything by category.</p>
+      </div>
+
+      <div class="category-grid">
+        <a href="#bags-products" class="category-card" data-category-target="bags-products">
+          <div class="category-img-wrap">
+            <img src="assets/bags/traditional_embroidered_ethnic_tote_bag/ethnic_multicolor_embroidered_tote_bag_cream_base.jpeg" alt="Bags Collection" />
+            <div class="category-overlay">
+              <span class="category-cta">Shop Now →</span>
+            </div>
+          </div>
+          <div class="category-info">
+            <h3 class="category-name">Bags</h3>
+            <p class="category-count">13 Products</p>
+          </div>
+        </a>
+
+        <a href="#perfumes-products" class="category-card" data-category-target="perfumes-products">
+          <div class="category-img-wrap">
+            <img src="assets/perfume/bella_vita_luxury_ceo_man_eau_de_parfum/bella_vita_luxury_honey_oud_eau_de_parfum_100_ml.png" alt="Perfume Collection" />
+            <div class="category-overlay">
+              <span class="category-cta">Shop Now →</span>
+            </div>
+          </div>
+          <div class="category-info">
+            <h3 class="category-name">Perfumes</h3>
+            <p class="category-count">30 Products</p>
+          </div>
+        </a>
+
+        <a href="#electronics-products" class="category-card" data-category-target="electronics-products">
+          <div class="category-img-wrap">
+            <img src="assets/electronics/3_in_1_multi_charging_cable/3_in_1_fast_charging_cable_white_edition_usb_a_to_type_c.jpeg" alt="Electronics Collection" />
+            <div class="category-overlay">
+              <span class="category-cta">Shop Now →</span>
+            </div>
+          </div>
+          <div class="category-info">
+            <h3 class="category-name">Electronics</h3>
+            <p class="category-count">33 Products</p>
+          </div>
+        </a>
+
+        <a href="#textile-products" class="category-card" data-category-target="textile-products">
+          <div class="category-img-wrap">
+            <img src="assets/textile/elegant_twisted_cotton_dupatta_set_3_colors_combo/elegant_decorative_fabric_tassel_set_sky_blue_white_gold.jpeg" alt="Textile Collection" />
+            <div class="category-overlay">
+              <span class="category-cta">Shop Now →</span>
+            </div>
+          </div>
+          <div class="category-info">
+            <h3 class="category-name">Textile</h3>
+            <p class="category-count">24 Products</p>
+          </div>
+        </a>
+
+        <a href="#personal-care-products" class="category-card" data-category-target="personal-care-products">
+          <div class="category-img-wrap">
+            <img src="assets/personal_care/fruit_scent_paper_soap_travel_hand_wash_sheets/sweet_together_watermelon_so_sweet_paper_soap_test_tube.png" alt="Personal Care Collection" />
+            <div class="category-overlay">
+              <span class="category-cta">Shop Now →</span>
+            </div>
+          </div>
+          <div class="category-info">
+            <h3 class="category-name">Personal care</h3>
+            <p class="category-count">13 Products</p>
+          </div>
+        </a>
+
+        <a href="#plastic-products" class="category-card" data-category-target="plastic-products">
+          <div class="category-img-wrap">
+            <img src="assets/plastic/unicorn_kids_water_bottle_set_3_piece_combo/unicorn_kids_water_bottle_set_3_in_1_combo_blue_edition.jpeg" alt="Plastic Items Collection" />
+            <div class="category-overlay">
+              <span class="category-cta">Shop Now →</span>
+            </div>
+          </div>
+          <div class="category-info">
+            <h3 class="category-name">Plastic items</h3>
+            <p class="category-count">20 Products</p>
+          </div>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== PROMO BANNER ========== -->
+  <section class="promo-banner">
+    <div class="promo-content">
+      <p class="promo-tag">Limited Time</p>
+      <h2 class="promo-title">Products sales <span>with Quality</span><br />Seasonal Picks</h2>
+      <a href="#categories" class="btn btn-primary">Shop the Sale</a>
+    </div>
+    <div class="promo-img-wrap">
+      <img src="https://images.unsplash.com/photo-1607082350899-7e105aa886ae?q=80&w=1470&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D" alt="Sale" />
+    </div>
+  </section>
+
+  <!-- ========== PRODUCTS ========== -->
+  <section id="textile-products" class="section products-section category-panel" data-category-panel>
+    <div class="container">
+      <div class="section-head">
+        <p class="section-label">Textile Range</p>
+        <h2 class="section-title">Textile Collection</h2>
+        <p class="section-desc">Browse the latest belts, socks, and festive textile sets from your updated textile category.</p>
+      </div>
+
+      <!-- Filter tabs (CSS-only) -->
+      
+
+      <div class="product-grid">
+        <div class="product-card" data-detail-gallery='[{"src":"assets/textile/quality_2_adidas_premium_cotton_ankle_socks_3_pair_combo/adidas_original_sport_socks_pack_of_3.png","alt":"Adidas Original Sport Socks Pack of 3"},{"src":"assets/textile/quality_2_adidas_premium_cotton_ankle_socks_3_pair_combo/adidas_ankle_socks_pack_of_3_black_navy_grey.png","alt":"Adidas Ankle Socks Pack of 3 Black Navy Grey"},{"src":"assets/textile/quality_2_adidas_premium_cotton_ankle_socks_3_pair_combo/adidas_ankle_socks_black_white.png","alt":"Adidas Ankle Socks Black White"},{"src":"assets/textile/quality_2_adidas_premium_cotton_ankle_socks_3_pair_combo/adidas_ankle_socks_grey_yellow.png","alt":"Adidas Ankle Socks Grey Yellow"},{"src":"assets/textile/quality_2_adidas_premium_cotton_ankle_socks_3_pair_combo/adidas_ankle_socks_navy_blue_white_2.png","alt":"Adidas Ankle Socks Navy Blue White"}]'>
+          <div class="product-img-wrap">
+            <img src="assets/textile/quality_2_adidas_premium_cotton_ankle_socks_3_pair_combo/adidas_original_sport_socks_pack_of_3.png" alt="Quality-2 Adidas Premium Cotton Ankle Socks - 3 Pair Combo Pack" />
+            <div class="product-badges"><span class="badge badge-new">New</span></div>
+            <div class="product-overlay"><button class="overlay-btn">Quick View</button></div>
+          </div>
+          <div class="product-info">
+            <p class="product-category">Textile Socks</p>
+            <h3 class="product-name">2-Quality Adidas Premium Cotton Ankle Socks - 3 Pair Combo Pack</h3>
+            <div class="product-footer"><div class="product-price"><span class="price-current">₹899</span><span class="price-original">₹1,199</span></div><button class="btn-cart">Add to Cart</button></div>
+          </div>
+        </div>
+
+        <div class="product-card" data-detail-gallery='[{"src":"assets/textile/adidas_premium_cotton_ankle_socks_3_pair_combo_multi_color/adidas_originals_ankle_socks_pack_of_3.png","alt":"Adidas Originals Ankle Socks Pack of 3"},{"src":"assets/textile/adidas_premium_cotton_ankle_socks_3_pair_combo_multi_color/adidas_ankle_socks_pack_of_3_navy_grey_black.png","alt":"Adidas Ankle Socks Pack of 3 Navy Grey Black"},{"src":"assets/textile/adidas_premium_cotton_ankle_socks_3_pair_combo_multi_color/adidas_ankle_socks_black_red.png","alt":"Adidas Ankle Socks Black Red"},{"src":"assets/textile/adidas_premium_cotton_ankle_socks_3_pair_combo_multi_color/adidas_ankle_socks_light_grey_orange.png","alt":"Adidas Ankle Socks Light Grey Orange"},{"src":"assets/textile/adidas_premium_cotton_ankle_socks_3_pair_combo_multi_color/adidas_ankle_socks_navy_blue_white.png","alt":"Adidas Ankle Socks Navy Blue White"}]'>
+          <div class="product-img-wrap">
+            <img src="assets/textile/adidas_premium_cotton_ankle_socks_3_pair_combo_multi_color/adidas_originals_ankle_socks_pack_of_3.png" alt="Adidas Premium Cotton Ankle Socks - 3 Pair Combo Multi Color" />
+            <div class="product-badges"><span class="badge badge-new">New</span></div>
+            <div class="product-overlay"><button class="overlay-btn">Quick View</button></div>
+          </div>
+          <div class="product-info">
+            <p class="product-category">Textile Socks</p>
+            <h3 class="product-name">Adidas Premium Cotton Ankle Socks - 3 Pair Combo Multi Color</h3>
+            <div class="product-footer"><div class="product-price"><span class="price-current">₹879</span><span class="price-original">₹1,099</span></div><button class="btn-cart">Add to Cart</button></div>
+          </div>
+        </div>
+
+        <div class="product-card" data-detail-gallery='[{"src":"assets/textile/buckle_leather_belt/mens_textured_leather_belt_with_automatic_buckle.jpeg","alt":"Textured Leather Belt Classic Black"},{"src":"assets/textile/buckle_leather_belt/mens_automatic_buckle_leather_belt_brown.png","alt":"Automatic Buckle Leather Belt Brown"},{"src":"assets/textile/buckle_leather_belt/mens_automatic_buckle_leather_belt_dark_brown.png","alt":"Automatic Buckle Leather Belt Dark Brown"},{"src":"assets/textile/buckle_leather_belt/mens_classic_leather_belt_with_pin_buckle_black.png","alt":"Classic Leather Belt Pin Buckle Black"},{"src":"assets/textile/buckle_leather_belt/mens_classic_leather_belt_with_pin_buckle_tan_brown.png","alt":"Classic Leather Belt Pin Buckle Tan Brown"},{"src":"assets/textile/buckle_leather_belt/mens_premium_leather_belt_with_automatic_buckle.jpeg","alt":"Premium Leather Belt Automatic Buckle Classic Brown"},{"src":"assets/textile/buckle_leather_belt/mens_premium_nylon_belt_with_designer_auto_lock_buckle.png","alt":"Premium Nylon Belt Auto-Lock Navy Blue"},{"src":"assets/textile/buckle_leather_belt/mens_tactical_nylon_belt_with_auto_lock_buckle_olive.png","alt":"Tactical Nylon Belt Auto-Lock Olive Green"},{"src":"assets/textile/buckle_leather_belt/mens_tactical_nylon_belt_with_automatic_buckle_black.png","alt":"Tactical Nylon Belt Automatic Black"},{"src":"assets/textile/buckle_leather_belt/mens_tactical_nylon_belt_with_quick_release_buckle_black.png","alt":"Tactical Nylon Belt Quick-Release Black"}]'>
+          <div class="product-img-wrap">
+            <img src="assets/textile/buckle_leather_belt/mens_tactical_nylon_belt_with_automatic_buckle_black.png" alt="Black Tactical Nameplate Belt" />
+            <div class="product-badges"><span class="badge badge-sale">New</span></div>
+            <div class="product-overlay"><button class="overlay-btn">Quick View</button></div>
+          </div>
+          <div class="product-info">
+            <p class="product-category">Textile Belt</p>
+            <h3 class="product-name">Buckle Leather Belt</h3>
+            <div class="product-footer"><div class="product-price"><span class="price-current">₹949</span><span class="price-original">₹1,149</span></div><button class="btn-cart">Add to Cart</button></div>
+          </div>
+        </div>
+
+        <div class="product-card" data-detail-gallery='[{"src":"assets/textile/ck_premium_cotton_ankle_socks_pack_of_3_grey_olive_green/unisex_cotton_ankle_socks_pack_of_3_grey_olive_navy.png","alt":"CK Ankle Socks Pack of 3"},{"src":"assets/textile/ck_premium_cotton_ankle_socks_pack_of_3_grey_olive_green/unisex_cotton_ankle_socks_light_grey_ck_style.png","alt":"CK Ankle Socks Light Grey"},{"src":"assets/textile/ck_premium_cotton_ankle_socks_pack_of_3_grey_olive_green/unisex_cotton_ankle_socks_olive_green_ck_style.png","alt":"CK Ankle Socks Olive Green"},{"src":"assets/textile/ck_premium_cotton_ankle_socks_pack_of_3_grey_olive_green/unisex_cotton_ankle_socks_navy_blue_ck_style.png","alt":"CK Ankle Socks Navy Blue"}]'>
+          <div class="product-img-wrap">
+            <img src="assets/textile/ck_premium_cotton_ankle_socks_pack_of_3_grey_olive_green/unisex_cotton_ankle_socks_pack_of_3_grey_olive_navy.png" alt="CK Premium Cotton Ankle Socks Pack of 3" />
+            <div class="product-overlay"><button class="overlay-btn">Quick View</button></div>
+          </div>
+          <div class="product-info">
+            <p class="product-category">Textile Belt</p>
+            <h3 class="product-name">CK Premium Cotton Ankle Socks Pack of 3</h3>
+            <div class="product-footer"><div class="product-price"><span class="price-current">₹799</span></div><button class="btn-cart">Add to Cart</button></div>
+          </div>
+        </div>
+
+        <div class="product-card" data-detail-gallery='[{"src":"assets/textile/elegant_twisted_cotton_dupatta_set_3_colors_combo/designer_decorative_fabric_tassel_set_gold_navy_blue.jpeg","alt":"Designer Decorative Fabric Tassel Set Gold Navy Blue"},{"src":"assets/textile/elegant_twisted_cotton_dupatta_set_3_colors_combo/designer_decorative_fabric_tassel_set_gold_purple_black.jpeg","alt":"Designer Decorative Fabric Tassel Set Gold Purple Black"},{"src":"assets/textile/elegant_twisted_cotton_dupatta_set_3_colors_combo/elegant_decorative_fabric_tassel_set_sky_blue_white_gold.jpeg","alt":"Elegant Decorative Fabric Tassel Set Sky Blue White Gold"},{"src":"assets/textile/elegant_twisted_cotton_dupatta_set_3_colors_combo/elegant_decorative_fabric_tassel_set_white_yellow_beige.jpeg","alt":"Elegant Decorative Fabric Tassel Set White Yellow Beige"},{"src":"assets/textile/elegant_twisted_cotton_dupatta_set_3_colors_combo/elegant_fabric_tassel_set_coral_red_black_slate_blue.jpeg","alt":"Elegant Fabric Tassel Set Coral Red Black Slate Blue"},{"src":"assets/textile/elegant_twisted_cotton_dupatta_set_3_colors_combo/festive_designer_fabric_tassel_set_gold_black_coral_orange.jpeg","alt":"Festive Designer Fabric Tassel Set Gold Black Coral Orange"},{"src":"assets/textile/elegant_twisted_cotton_dupatta_set_3_colors_combo/luxury_braided_tassel_set_gold_white_black.jpeg","alt":"Luxury Braided Tassel Set Gold White Black"},{"src":"assets/textile/elegant_twisted_cotton_dupatta_set_3_colors_combo/luxury_designer_fabric_tassel_set_black_gold_navy_blue.jpeg","alt":"Luxury Designer Fabric Tassel Set Black Gold Navy Blue"},{"src":"assets/textile/elegant_twisted_cotton_dupatta_set_3_colors_combo/premium_braided_fabric_tassel_set_coral_red_black_steel_blue.jpeg","alt":"Premium Braided Fabric Tassel Set Coral Red Black Steel Blue"},{"src":"assets/textile/elegant_twisted_cotton_dupatta_set_3_colors_combo/premium_decorative_fabric_tassel_set_gold_black_royal_blue.jpeg","alt":"Premium Decorative Fabric Tassel Set Gold Black Royal Blue"},{"src":"assets/textile/elegant_twisted_cotton_dupatta_set_3_colors_combo/premium_printed_fabric_tassel_set_white_black_red.jpeg","alt":"Premium Printed Fabric Tassel Set White Black Red"},{"src":"assets/textile/elegant_twisted_cotton_dupatta_set_3_colors_combo/royal_festive_fabric_tassel_set_gold_coral_red_black.jpeg","alt":"Royal Festive Fabric Tassel Set Gold Coral Red Black"},{"src":"assets/textile/elegant_twisted_cotton_dupatta_set_3_colors_combo/traditional_decorative_fabric_tassel_set_red_white_mustard.jpeg","alt":"Traditional Decorative Fabric Tassel Set Red White Mustard"}]'>
+          <div class="product-img-wrap">
+            <img src="assets/textile/elegant_twisted_cotton_dupatta_set_3_colors_combo/designer_decorative_fabric_tassel_set_gold_navy_blue.jpeg" alt="TJet Black Tactical Belt" />
+            <div class="product-badges"><span class="badge badge-new">Hot</span></div>
+            <div class="product-overlay"><button class="overlay-btn">Quick View</button></div>
+          </div>
+          <div class="product-info">
+            <p class="product-category">Textile Belt</p>
+            <h3 class="product-name">Elegant Twisted Cotton Dupatta Set 3 Colors Combo</h3>
+            <div class="product-footer"><div class="product-price"><span class="price-current">₹999</span><span class="price-original">₹1,299</span></div><button class="btn-cart">Add to Cart</button></div>
+          </div>
+        </div>
+
+        <div class="product-card" data-detail-gallery='[{"src":"assets/textile/classic_cotton_ankle_socks_pack_of_3_navy_blue_charcoal/unisex_ankle_socks_pack_of_3_navy_grey_black_stripes.jpg","alt":"Unisex Ankle Socks Pack of 3 Navy Grey Black Stripes"},{"src":"assets/textile/classic_cotton_ankle_socks_pack_of_3_navy_blue_charcoal/unisex_cotton_ankle_socks_pack_of_3_navy_blue_dark_grey.jpg","alt":"Unisex Cotton Ankle Socks Pack of 3 Navy Blue Dark Grey"}]'>
+          <div class="product-img-wrap">
+            <img src="assets/textile/classic_cotton_ankle_socks_pack_of_3_navy_blue_charcoal/unisex_ankle_socks_pack_of_3_navy_grey_black_stripes.jpg" alt="Black Tactical Nylon Belt" />
+            <div class="product-overlay"><button class="overlay-btn">Quick View</button></div>
+          </div>
+          <div class="product-info">
+            <p class="product-category">Textile Belt</p>
+            <h3 class="product-name">Classic Cotton Ankle Socks Pack of 3 Navy Blue Charcoal</h3>
+            <div class="product-footer"><div class="product-price"><span class="price-current">₹849</span></div><button class="btn-cart">Add to Cart</button></div>
+          </div>
+        </div>
+
+        
+
+
+        <div class="product-card" data-detail-gallery='[{"src":"assets/textile/jockey_premium_ankle_socks_3_color_combo_black_dark_grey/jockey_sport_ankle_socks_3_pair_pack.png","alt":"Jockey Sport Ankle Socks 3 Pair Pack"},{"src":"assets/textile/jockey_premium_ankle_socks_3_color_combo_black_dark_grey/jockey_sport_ankle_socks_3_pair_pack_black_grey_navy.png","alt":"Jockey Sport Ankle Socks 3 Pair Pack Black Grey Navy"},{"src":"assets/textile/jockey_premium_ankle_socks_3_color_combo_black_dark_grey/jockey_sport_ankle_socks_black_white_stripes.png","alt":"Jockey Sport Ankle Socks Black White Stripes"},{"src":"assets/textile/jockey_premium_ankle_socks_3_color_combo_black_dark_grey/jockey_sport_ankle_socks_grey_red_stripes.png","alt":"Jockey Sport Ankle Socks Grey Red Stripes"},{"src":"assets/textile/jockey_premium_ankle_socks_3_color_combo_black_dark_grey/jockey_sport_ankle_socks_navy_blue_beige_stripes.png","alt":"Jockey Sport Ankle Socks Navy Blue Beige Stripes"}]'>
+          <div class="product-img-wrap">
+            <img src="assets/textile/jockey_premium_ankle_socks_3_color_combo_black_dark_grey/jockey_sport_ankle_socks_3_pair_pack.png" alt="Jockey Premium Ankle Socks – 3 Color Combo (Black, Dark Grey, Navy Blue)" />
+            <div class="product-badges"><span class="badge badge-sale">Pack</span></div>
+            <div class="product-overlay"><button class="overlay-btn">Quick View</button></div>
+          </div>
+          <div class="product-info">
+            <p class="product-category">Textile Socks</p>
+            <h3 class="product-name">Jockey Premium Ankle Socks – 3 Color Combo (Black, Dark Grey, Navy Blue)</h3>
+            <div class="product-footer"><div class="product-price"><span class="price-current">₹299</span><span class="price-original">₹399</span></div><button class="btn-cart">Add to Cart</button></div>
+          </div>
+        </div>
+
+        <div class="product-card" data-detail-gallery='[{"src":"assets/textile/levis_premium_cotton_ankle_socks_3_pair_combo/levis_premium_cotton_socks_3_pair_pack_black_edition.png","alt":"Levi&apos;s Premium Cotton Socks 3 Pair Pack Black Edition"},{"src":"assets/textile/levis_premium_cotton_ankle_socks_3_pair_combo/levis_ankle_socks_black_comfort_edition.png","alt":"Levi&apos;s Ankle Socks Black Comfort Edition"},{"src":"assets/textile/levis_premium_cotton_ankle_socks_3_pair_combo/levis_ankle_socks_grey_sport_edition.png","alt":"Levi&apos;s Ankle Socks Grey Sport Edition"},{"src":"assets/textile/levis_premium_cotton_ankle_socks_3_pair_combo/levis_ankle_socks_navy_blue_edition.png","alt":"Levi&apos;s Ankle Socks Navy Blue Edition"}]'>
+          <div class="product-img-wrap">
+            <img src="assets/textile/levis_premium_cotton_ankle_socks_3_pair_combo/levis_premium_cotton_socks_3_pair_pack_black_edition.png" alt="Levi's Premium Cotton Ankle Socks (3 Pair Combo Pack)" />
+            <div class="product-overlay"><button class="overlay-btn">Quick View</button></div>
+          </div>
+          <div class="product-info">
+            <p class="product-category">Textile Socks</p>
+            <h3 class="product-name">Levi's Premium Cotton Ankle Socks (3 Pair Combo Pack)</h3>
+            <div class="product-footer"><div class="product-price"><span class="price-current">₹929</span></div><button class="btn-cart">Add to Cart</button></div>
+          </div>
+        </div>
+
+        <div class="product-card" data-detail-gallery='[{"src":"assets/textile/polo_premium_cotton_ankle_socks_3_color_combo_black/polo_ralph_lauren_ankle_socks_3_pair_pack.png","alt":"Polo Ralph Lauren Ankle Socks 3 Pair Pack"},{"src":"assets/textile/polo_premium_cotton_ankle_socks_3_color_combo_black/polo_ankle_socks_combo_classic_3_pair_pack.png","alt":"Polo Ankle Socks Combo Classic 3 Pair Pack"},{"src":"assets/textile/polo_premium_cotton_ankle_socks_3_color_combo_black/polo_ankle_socks_black_sport_edition.png","alt":"Polo Ankle Socks Black Sport Edition"},{"src":"assets/textile/polo_premium_cotton_ankle_socks_3_color_combo_black/polo_ankle_socks_grey_sport_stripe_edition.png","alt":"Polo Ankle Socks Grey Sport Stripe Edition"},{"src":"assets/textile/polo_premium_cotton_ankle_socks_3_color_combo_black/polo_ankle_socks_navy_blue_classic_edition.png","alt":"Polo Ankle Socks Navy Blue Classic Edition"}]'>
+          <div class="product-img-wrap">
+            <img src="assets/textile/polo_premium_cotton_ankle_socks_3_color_combo_black/polo_ralph_lauren_ankle_socks_3_pair_pack.png" alt="POLO Premium Cotton Ankle Socks – 3 Color Combo (Black, Navy, Grey)" />
+            <div class="product-badges"><span class="badge badge-sale">−10%</span></div>
+            <div class="product-overlay"><button class="overlay-btn">Quick View</button></div>
+          </div>
+          <div class="product-info">
+            <p class="product-category">Textile Socks</p>
+            <h3 class="product-name">POLO Premium Cotton Ankle Socks – 3 Color Combo (Black, Navy, Grey)</h3>
+            <div class="product-footer"><div class="product-price"><span class="price-current">₹899</span><span class="price-original">₹999</span></div><button class="btn-cart">Add to Cart</button></div>
+          </div>
+        </div>
+
+        <div class="product-card" data-detail-gallery='[{"src":"assets/textile/premium_printed_cotton_handkerchiefs_8_piece_set/premium_printed_cotton_scarf_8_piece_pack.png","alt":"Premium Printed Cotton Handkerchiefs 8 Piece Pack"},{"src":"assets/textile/premium_printed_cotton_handkerchiefs_8_piece_set/colorful_printed_cotton_scarf_7_piece_pack.png","alt":"Colorful Printed Cotton Handkerchiefs 7 Piece Pack"}]'>
+          <div class="product-img-wrap">
+            <img src="assets/textile/premium_printed_cotton_handkerchiefs_8_piece_set/premium_printed_cotton_scarf_8_piece_pack.png" alt="Premium Printed Cotton Handkerchiefs (8 Piece Set)" />
+            <div class="product-badges"><span class="badge badge-new">New</span></div>
+            <div class="product-overlay"><button class="overlay-btn">Quick View</button></div>
+          </div>
+          <div class="product-info">
+            <p class="product-category">Textile Accessories</p>
+            <h3 class="product-name">Premium Printed Cotton SCARF (8 Piece Set)</h3>
+            <div class="product-footer"><div class="product-price"><span class="price-current">₹1,299</span></div><button class="btn-cart">Add to Cart</button></div>
+          </div>
+        </div>
+
+        <div class="product-card" data-detail-gallery='[{"src":"assets/textile/quality_1_nike_premium_dri_fit_ankle_socks_multi_color_pack/nike_dri_fit_performance_cotton_cushioned_ankle_socks.png","alt":"Nike Dri-FIT Performance Cotton Cushioned Ankle Socks Pack of 3"},{"src":"assets/textile/quality_1_nike_premium_dri_fit_ankle_socks_multi_color_pack/nike_dri_fit_ankle_socks_pack_of_3_black_grey.png","alt":"Nike Dri-FIT Ankle Socks Pack of 3 Black Grey Navy"},{"src":"assets/textile/quality_1_nike_premium_dri_fit_ankle_socks_multi_color_pack/nike_dri_fit_ankle_socks_black_pink.png","alt":"Nike Dri-FIT Ankle Socks Black Pink"},{"src":"assets/textile/quality_1_nike_premium_dri_fit_ankle_socks_multi_color_pack/nike_dri_fit_ankle_socks_dark_grey.png","alt":"Nike Dri-FIT Ankle Socks Dark Grey"},{"src":"assets/textile/quality_1_nike_premium_dri_fit_ankle_socks_multi_color_pack/nike_dri_fit_ankle_socks_light_grey.png","alt":"Nike Dri-FIT Ankle Socks Light Grey"},{"src":"assets/textile/quality_1_nike_premium_dri_fit_ankle_socks_multi_color_pack/nike_dri_fit_ankle_socks_navy_blue.png","alt":"Nike Dri-FIT Ankle Socks Navy Blue"}]'>
+          <div class="product-img-wrap">
+            <img src="assets/textile/quality_1_nike_premium_dri_fit_ankle_socks_multi_color_pack/nike_dri_fit_performance_cotton_cushioned_ankle_socks.png" alt="Quality-1 Nike Premium Dri-Fit Ankle Socks – Multi Color Pack (3 Pairs)" />
+            <div class="product-overlay"><button class="overlay-btn">Quick View</button></div>
+          </div>
+          <div class="product-info">
+            <p class="product-category">Textile Socks</p>
+            <h3 class="product-name">1-Quality Nike Premium Dri-Fit Ankle Socks – Multi Color Pack (3 Pairs)</h3>
+            <div class="product-footer"><div class="product-price"><span class="price-current">₹1,349</span></div><button class="btn-cart">Add to Cart</button></div>
+          </div>
+        </div>
+
+
+        <div class="product-card" data-detail-gallery='[{"src":"assets/textile/reebok_premium_cotton_ankle_socks_3_color_combo_black/reebok_ankle_socks_3_pair_pack_multicolor_logo_edition.png","alt":"Reebok Ankle Socks 3 Pair Pack Multicolor Logo Edition"},{"src":"assets/textile/reebok_premium_cotton_ankle_socks_3_color_combo_black/reebok_ankle_socks_3_pair_combo_black_white_grey.png","alt":"Reebok Ankle Socks 3 Pair Combo Black White Grey"},{"src":"assets/textile/reebok_premium_cotton_ankle_socks_3_color_combo_black/reebok_ankle_socks_black_sport_edition.png","alt":"Reebok Ankle Socks Black Sport Edition"},{"src":"assets/textile/reebok_premium_cotton_ankle_socks_3_color_combo_black/reebok_ankle_socks_grey_sport_edition.png","alt":"Reebok Ankle Socks Grey Sport Edition"},{"src":"assets/textile/reebok_premium_cotton_ankle_socks_3_color_combo_black/reebok_ankle_socks_white_sport_edition.png","alt":"Reebok Ankle Socks White Sport Edition"}]'>
+          <div class="product-img-wrap">
+            <img src="assets/textile/reebok_premium_cotton_ankle_socks_3_color_combo_black/reebok_ankle_socks_3_pair_pack_multicolor_logo_edition.png" alt="Reebok Premium Cotton Ankle Socks – 3 Color Combo (Black, Light Grey, Dark Grey)" />
+            <div class="product-badges"><span class="badge badge-sale">Festive</span></div>
+            <div class="product-overlay"><button class="overlay-btn">Quick View</button></div>
+          </div>
+          <div class="product-info">
+            <p class="product-category">Textile Socks</p>
+            <h3 class="product-name">Reebok Premium Cotton Ankle Socks – 3 Color Combo (Black, Light Grey, Dark Grey)</h3>
+            <div class="product-footer"><div class="product-price"><span class="price-current">₹1,399</span></div><button class="btn-cart">Add to Cart</button></div>
+          </div>
+        </div>
+
+
+      </div>
+
+      
+    </div>
+  </section>
+
+  <!-- ========== PERFUMES ========== -->
+  <section class="section products-section category-panel" id="perfumes-products" data-category-panel>
+    <div class="container">
+      <div class="section-head">
+        <p class="section-label">Fragrance Range</p>
+        <h2 class="section-title">Perfumes Collection</h2>
+        <p class="section-desc">Clicking the Perfumes category now brings you here, with all your new perfume images shown together.</p>
+      </div>
+
+      
+
+<div class="product-grid">
+<!-- Perfume product cards autogenerated from perfume directory -->
+        <div class="product-card" data-detail-gallery='[{"src":"assets/perfume/american_girl_apparel_parfum/american_girl_apparel_parfum_100_ml.png","alt":"American Girl Apparel Parfum (100 ml)"}]'>
+          <div class="product-img-wrap">
+            <img src="assets/perfume/american_girl_apparel_parfum/american_girl_apparel_parfum_100_ml.png" alt="American Girl Apparel Parfum (100 ml)" />
+            <div class="product-overlay"><button class="overlay-btn">Quick View</button></div>
+          </div>
+          <div class="product-info">
+            <p class="product-category">Perfumes</p>
+            <h3 class="product-name">American Girl Apparel Parfum (100 ml)</h3>
+            <div class="product-footer"><div class="product-price"><span class="price-current">₹699</span></div><button class="btn-cart">Add to Cart</button></div>
+          </div>
+        </div>
+        <div class="product-card" data-detail-gallery='[{"src":"assets/perfume/attarful_apparel_parfum/attarful_apparel_parfum_100_ml_front_view.png","alt":"Front view"},{"src":"assets/perfume/attarful_apparel_parfum/attarful_apparel_parfum_100_ml_back_side_view.png","alt":"Back side view"},{"src":"assets/perfume/attarful_apparel_parfum/attarful_apparel_parfum_100_ml_side_view.png","alt":"Side view"}]'>
+          <div class="product-img-wrap">
+            <img src="assets/perfume/attarful_apparel_parfum/attarful_apparel_parfum_100_ml_front_view.png" alt="Attarful Apparel Parfum (100 ml) Front view" />
+            <div class="product-overlay"><button class="overlay-btn">Quick View</button></div>
+          </div>
+          <div class="product-info">
+            <p class="product-category">Perfumes</p>
+            <h3 class="product-name">Attarful Apparel Parfum (100 Ml)</h3>
+            <div class="product-footer"><div class="product-price"><span class="price-current">₹699</span></div><button class="btn-cart">Add to Cart</button></div>
+          </div>
+        </div>
+        <div class="product-card" data-detail-gallery='[{"src":"assets/perfume/cool_wave_apparel_parfum/cool_wave_apparel_parfum_100_ml.jpeg","alt":"Cool Wave Apparel Parfum (100 ml)"},{"src":"assets/perfume/cool_wave_apparel_parfum/cussi_apparel_parfum_100_ml.png","alt":"CUSSI Apparel Parfum (100 ml)"},{"src":"assets/perfume/cool_wave_apparel_parfum/bose_high_apparel_parfum_100_ml.png","alt":"BOSE High Apparel Parfum (100 ml)"}]'>
+          <div class="product-img-wrap">
+            <img src="assets/perfume/cool_wave_apparel_parfum/cool_wave_apparel_parfum_100_ml.jpeg" alt="Cool Wave Apparel Parfum (100 ml)" />
+            <div class="product-overlay"><button class="overlay-btn">Quick View</button></div>
+          </div>
+          <div class="product-info">
+            <p class="product-category">Perfumes</p>
+            <h3 class="product-name">Cool Wave Apparel Parfum (100 ml)</h3>
+            <div class="product-footer"><div class="product-price"><span class="price-current">₹699</span></div><button class="btn-cart">Add to Cart</button></div>
+          </div>
+        </div>
+        <div class="product-card" data-detail-gallery='[{"src":"assets/perfume/beautiful_girl_apparel_parfum/brd_zex_apparel_parfum_100_ml.png","alt":"BRD Zex Apparel Parfum (100 ml)"},{"src":"assets/perfume/beautiful_girl_apparel_parfum/beautiful_girl_apparel_parfum_100_ml.png","alt":"Beautiful Girl Apparel Parfum (100 ml)"},{"src":"assets/perfume/beautiful_girl_apparel_parfum/blue_men_apparel_parfum_100_ml.png","alt":"Blue Men Apparel Parfum (100 ml)"},{"src":"assets/perfume/beautiful_girl_apparel_parfum/brit_apparel_parfum_100_ml.png","alt":"BRIT Apparel Parfum (100 ml)"},{"src":"assets/perfume/beautiful_girl_apparel_parfum/chocolate_brp_apparel_parfum_100_ml.png","alt":"Chocolate BRP Apparel Parfum (100 ml)"}]'>
+          <div class="product-img-wrap">
+            <img src="assets/perfume/beautiful_girl_apparel_parfum/brd_zex_apparel_parfum_100_ml.png" alt="BRD Zex Apparel Parfum (100 ml)" />
+            <div class="product-overlay"><button class="overlay-btn">Quick View</button></div>
+          </div>
+          <div class="product-info">
+            <p class="product-category">Perfumes</p>
+            <h3 class="product-name">Brd Zex Apparel Parfum (100 Ml)</h3>
+            <div class="product-footer"><div class="product-price"><span class="price-current">₹699</span></div><button class="btn-cart">Add to Cart</button></div>
+          </div>
+        </div>
+        <div class="product-card" data-detail-gallery='[{"src":"assets/perfume/bella_vita_luxury_ceo_man_eau_de_parfum/bella_vita_luxury_ceo_man_eau_de_parfum_100_ml.png","alt":"Bella Vita Luxury CEO Man Eau De Parfum (100 ml)"},{"src":"assets/perfume/bella_vita_luxury_ceo_man_eau_de_parfum/bella_vita_luxury_honey_oud_eau_de_parfum_100_ml.png","alt":"Bella Vita Luxury Honey Oud Eau De Parfum (100 ml)"},{"src":"assets/perfume/bella_vita_luxury_ceo_man_eau_de_parfum/bella_vitaLuxury_skai_aquatic_eau_de_cologne_100_ml.png","alt":"Bella Vita Luxury Skai Aquatic Eau De Cologne (100 ml)"},{"src":"assets/perfume/bella_vita_luxury_ceo_man_eau_de_parfum/bella_vita_luxury_white_oud_eau_de_parfum_100_ml.png","alt":"Bella Vita Luxury White Oud Eau De Parfum (100 ml)"}]'>
+          <div class="product-img-wrap">
+            <img src="assets/perfume/bella_vita_luxury_ceo_man_eau_de_parfum/bella_vita_luxury_ceo_man_eau_de_parfum_100_ml.png" alt="Bella Vita Luxury CEO Man Eau De Parfum (100 ml)" />
+            <div class="product-overlay"><button class="overlay-btn">Quick View</button></div>
+          </div>
+          <div class="product-info">
+            <p class="product-category">Perfumes</p>
+            <h3 class="product-name">Bella Vita Luxury CEO Man Eau De Parfum (100 ML)</h3>
+            <div class="product-footer"><div class="product-price"><span class="price-current">₹699</span></div><button class="btn-cart">Add to Cart</button></div>
+          </div>
+        </div>
+        <div class="product-card" data-detail-gallery='[{"src":"assets/perfume/jagler_original_apparel_parfum/jagler_original_apparel_parfum_100_ml.png","alt":"Jagler Original Apparel Parfum (100 ml)"},{"src":"assets/perfume/jagler_original_apparel_parfum/jagluer_original_black_apparel_parfum_100_ml.png","alt":"Jagluer Original Black Apparel Parfum (100 ml)"}]'>
+          <div class="product-img-wrap">
+            <img src="assets/perfume/jagler_original_apparel_parfum/jagler_original_apparel_parfum_100_ml.png" alt="Jagler Original Apparel Parfum (100 ml)" />
+            <div class="product-overlay"><button class="overlay-btn">Quick View</button></div>
+          </div>
+          <div class="product-info">
+            <p class="product-category">Perfumes</p>
+            <h3 class="product-name">Jagler Original Apparel Parfum (100 ml)</h3>
+            <div class="product-footer"><div class="product-price"><span class="price-current">₹699</span></div><button class="btn-cart">Add to Cart</button></div>
+          </div>
+        </div>
+        <div class="product-card" data-detail-gallery='[{"src":"assets/perfume/javadhu_apparel_parfum/javadhu_apparel_aarfum_100_ml.png","alt":"Javadhu Apparel Parfum (100 ml)"},{"src":"assets/perfume/javadhu_apparel_parfum/jazz_apparel_parfum_100_ml.png","alt":"Jazz Apparel Parfum (100 ml)"}]'>
+          <div class="product-img-wrap">
+            <img src="assets/perfume/javadhu_apparel_parfum/javadhu_apparel_aarfum_100_ml.png" alt="Javadhu Apparel Parfum (100 ml)" />
+            <div class="product-overlay"><button class="overlay-btn">Quick View</button></div>
+          </div>
+          <div class="product-info">
+            <p class="product-category">Perfumes</p>
+            <h3 class="product-name">Javadhu Apparel Parfum (100 ml)</h3>
+            <div class="product-footer"><div class="product-price"><span class="price-current">₹699</span></div><button class="btn-cart">Add to Cart</button></div>
+          </div>
+        </div>
+        <div class="product-card" data-detail-gallery='[{"src":"assets/perfume/jmd_apparel_parfum/jmd_24_carats_apparel_parfum_100_ml.png","alt":"JMD 24 Carats Apparel Parfum (100 ml)"},{"src":"assets/perfume/jmd_apparel_parfum/jmd_cr7_apparel_parfum_100ml.png","alt":"JMD CR7 Apparel Parfum (100 ml)"},{"src":"assets/perfume/jmd_apparel_parfum/jmd_pollo_apparel_parfum_100_ml.png","alt":"JMD Pollo Apparel Parfum (100 ml)"}]'>
+          <div class="product-img-wrap">
+            <img src="assets/perfume/jmd_apparel_parfum/jmd_24_carats_apparel_parfum_100_ml.png" alt="JMD 24 Carats Apparel Parfum (100 ml)" />
+            <div class="product-overlay"><button class="overlay-btn">Quick View</button></div>
+          </div>
+          <div class="product-info">
+            <p class="product-category">Perfumes</p>
+            <h3 class="product-name">JMD 24 Carats Apparel Parfum (100 ml)</h3>
+            <div class="product-footer"><div class="product-price"><span class="price-current">₹699</span></div><button class="btn-cart">Add to Cart</button></div>
+          </div>
+        </div>
+        <div class="product-card" data-detail-gallery='[{"src":"assets/perfume/jmp_apparel_parfum/jmp_black_london_apparel_parfum_100_ml.png","alt":"JMP Black London Apparel Parfum (100 ml)"},{"src":"assets/perfume/jmp_apparel_parfum/jmp_d_love_apparel_parfum_100_ml.png","alt":"JMP D-Love Apparel Parfum (100 ml)"}]'>
+          <div class="product-img-wrap">
+            <img src="assets/perfume/jmp_apparel_parfum/jmp_black_london_apparel_parfum_100_ml.png" alt="JMP Black London Apparel Parfum (100 ml)" />
+            <div class="product-overlay"><button class="overlay-btn">Quick View</button></div>
+          </div>
+          <div class="product-info">
+            <p class="product-category">Perfumes</p>
+            <h3 class="product-name">JMP Black London Apparel Parfum (100 ml)</h3>
+            <div class="product-footer"><div class="product-price"><span class="price-current">₹699</span></div><button class="btn-cart">Add to Cart</button></div>
+          </div>
+        </div>
+        <div class="product-card" data-detail-gallery='[{"src":"assets/perfume/white_london_apparel_parfum/white_london_apparel_parfum_100_ml.png","alt":"White London Apparel Parfum (100 ml)"},{"src":"assets/perfume/white_london_apparel_parfum/royal_meeraj_apparel_parfum_100_ml.jpeg","alt":"Royal Meeraj Apparel Parfum (100 ml)"},{"src":"assets/perfume/white_london_apparel_parfum/sk_london_eau_de_fabric_apparel_spray_100_ml.png","alt":"SK London Eau De Fabric Apparel Spray (100 ml)"},{"src":"assets/perfume/white_london_apparel_parfum/white_oud_apparel_parfum_100_ml.jpeg","alt":"White Oud Apparel Parfum (100 ml)"}]'>
+          <div class="product-img-wrap">
+            <img src="assets/perfume/white_london_apparel_parfum/white_london_apparel_parfum_100_ml.png" alt="White London Apparel Parfum (100 ml)" />
+            <div class="product-overlay"><button class="overlay-btn">Quick View</button></div>
+          </div>
+          <div class="product-info">
+            <p class="product-category">Perfumes</p>
+            <h3 class="product-name">White London Apparel Parfum (100 Ml)</h3>
+            <div class="product-footer"><div class="product-price"><span class="price-current">₹699</span></div><button class="btn-cart">Add to Cart</button></div>
+          </div>
+        </div>
+        <div class="product-card" data-detail-gallery='[{"src":"assets/perfume/new_tuleep_flower_apparel_parfum/new_tuleep_flower_apparel_parfum_100_ml.jpeg","alt":"New Tuleep Flower Apparel Parfum (100 ml)"},{"src":"assets/perfume/new_tuleep_flower_apparel_parfum/iceberg_apparel_parfum_100_ml.png","alt":"Iceberg Apparel Parfum (100 ml)"},{"src":"assets/perfume/new_tuleep_flower_apparel_parfum/licast_pour_elle_apparel_parfum_100_ml.png","alt":"Licast Pour Elle Apparel Parfum (100 ml)"}]'>
+          <div class="product-img-wrap">
+            <img src="assets/perfume/new_tuleep_flower_apparel_parfum/new_tuleep_flower_apparel_parfum_100_ml.jpeg" alt="New Tuleep Flower Apparel Parfum (100 ml)" />
+            <div class="product-overlay"><button class="overlay-btn">Quick View</button></div>
+          </div>
+          <div class="product-info">
+            <p class="product-category">Perfumes</p>
+            <h3 class="product-name">New Tuleep Flower Apparel Parfum (100 ml)</h3>
+            <div class="product-footer"><div class="product-price"><span class="price-current">₹699</span></div><button class="btn-cart">Add to Cart</button></div>
+          </div>
+        </div>
+
+</div>
+
+      
+  </section>
+
+  <section class="section products-section category-panel" id="bags-products" data-category-panel>
+    <div class="container">
+      <div class="section-head">
+        <p class="section-label">Bags Collection</p>
+        <h2 class="section-title">Bags Collection</h2>
+        <p class="section-desc">Clicking the Bags category now opens this dedicated gallery with all your new bag images.</p>
+      </div>
+      <div class="product-grid" id="bags-grid">
+        <div class="product-card" data-detail-gallery='[{"src":"assets/bags/wb_wild_bags_shoulder_sling_bags/wb_wild_bags_compact_sling_bag_blue_edition.png","alt":"Wild Bags Compact Sling Blue Edition"},{"src":"assets/bags/wb_wild_bags_shoulder_sling_bags/wb_wild_bags_shoulder_sling_bag_mustard_yellow_front_view.png","alt":"Wild Bags Shoulder Sling Mustard Front View"},{"src":"assets/bags/wb_wild_bags_shoulder_sling_bags/wb_wild_bags_shoulder_sling_bag_mustard_yellow_inside_view.png","alt":"Wild Bags Shoulder Sling Mustard Inside View"},{"src":"assets/bags/wb_wild_bags_shoulder_sling_bags/wb_wild_bags_shoulder_tote_sling_bag_navy_blue_edition.png","alt":"Wild Bags Shoulder Tote Sling Navy Blue Edition"},{"src":"assets/bags/wb_wild_bags_shoulder_sling_bags/wb_wild_bags_grey_sling_bag.png","alt":"Wild Bags Grey Sling Bag"},{"src":"assets/bags/wb_wild_bags_shoulder_sling_bags/wb_wild_bags_blue_sling_bag.png","alt":"Wild Bags Blue Sling Bag"},{"src":"assets/bags/wb_wild_bags_shoulder_sling_bags/wb_wild_bags_black_sling_bag.png","alt":"Wild Bags Black Sling Bag"}]'>
+          <div class="product-img-wrap">
+            <img src="assets/bags/wb_wild_bags_shoulder_sling_bags/wb_wild_bags_compact_sling_bag_blue_edition.png" alt="WB Wild Bags Compact Sling Bag Collection" />
+            <div class="product-badges"><span class="badge badge-new">New</span></div>
+            <div class="product-overlay"><button class="overlay-btn">Quick View</button></div>
+          </div>
+          <div class="product-info">
+            <p class="product-category">Bags</p>
+            <h3 class="product-name">WB Wild Bags Compact Sling Bag Collection</h3>
+            <div class="product-footer"><div class="product-price"><span class="price-current">Rs.1,299</span><span class="price-original">Rs.1,599</span></div><button class="btn-cart">Add to Cart</button></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section products-section category-panel" id="electronics-products" data-category-panel>
+    <div class="container">
+      <div class="section-head">
+        <p class="section-label">Electronics Range</p>
+        <h2 class="section-title">Electronics Collection</h2>
+        <p class="section-desc">Clicking the Electronics category now opens this dedicated gallery with all your new electronics images.</p>
+      </div>
+      <div class="product-grid" id="electronics-grid">
+        <div class="product-card">
+          <div class="product-img-wrap">
+            <img src="assets/electronics/xr_600_650_smart_watch/smartwatch_square_dial_black.jpg" alt="Electronics Collection Preview" />
+            <div class="product-overlay"><button class="overlay-btn">Quick View</button></div>
+          </div>
+          <div class="product-info">
+            <p class="product-category">Electronics</p>
+            <h3 class="product-name">Electronics Collection Preview</h3>
+            <div class="product-footer"><div class="product-price"><span class="price-current">Loading...</span></div><button class="btn-cart">View More</button></div>
+          </div>
+        </div>
+      </div>
+      
+    </div>
+  </section>
+
+  <section class="section products-section category-panel" id="electronics-products-live" data-category-panel>
+    <div class="container">
+      <div class="section-head">
+        <p class="section-label">Electronics Range</p>
+        <h2 class="section-title">Electronics Category</h2>
+        <p class="section-desc">This category panel opens by itself and closes the previous one. We can fill it with your electronics images whenever you’re ready.</p>
+      </div>
+      <div class="product-grid">
+        <div class="product-card">
+          <div class="product-img-wrap">
+            <img src="https://images.unsplash.com/photo-1491553895911-0055eca6402d?w=600&q=80" alt="Electronics Category Preview" />
+          </div>
+          <div class="product-info">
+            <p class="product-category">Electronics</p>
+            <h3 class="product-name">Electronics Collection Preview</h3>
+            <div class="product-footer"><div class="product-price"><span class="price-current">Coming Soon</span></div><button class="btn-cart">View More</button></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section products-section category-panel" id="personal-care-products" data-category-panel>
+    <div class="container">
+      <div class="section-head">
+        <p class="section-label">Personal Care</p>
+        <h2 class="section-title">Personal Care Collection</h2>
+        <p class="section-desc">Clicking the Personal care category now opens this dedicated gallery with all your new personal care images.</p>
+      </div>
+      <div class="product-grid" id="personal-care-grid"></div>
+    </div>
+  </section>
+
+  <section class="section products-section category-panel" id="plastic-products" data-category-panel>
+    <div class="container">
+      <div class="section-head">
+        <p class="section-label">Plastic Items</p>
+        <h2 class="section-title">Plastic Items Collection</h2>
+        <p class="section-desc">Clicking the Plastic items category now opens this dedicated gallery with all your new plastic item images.</p>
+      </div>
+      <div class="product-grid" id="plastic-grid">
+        <div class="product-card">
+          <div class="product-img-wrap">
+            <img src="assets/plastic/unicorn_kids_water_bottle_set_3_piece_combo/unicorn_kids_water_bottle_set_3_in_1_combo_blue_edition.jpeg" alt="Plastic Items Collection Preview" />
+          </div>
+          <div class="product-info">
+            <p class="product-category">Plastic Items</p>
+            <h3 class="product-name">Plastic Items Preview</h3>
+            <div class="product-footer"><div class="product-price"><span class="price-current">Coming Soon</span></div><button class="btn-cart">View More</button></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section product-detail-section" id="product-detail">
+    <div class="container">
+      <div class="section-head">
+        <p class="section-label">Product Detail</p>
+        <h2 class="section-title">Explore the Product</h2>
+        <p class="section-desc">Choose color, adjust quantity, and review the key specifications before you enquire.</p>
+        <button class="btn btn-outline detail-back-btn" id="detail-back-btn" type="button" style="margin-top:1.5rem">← Back to Products</button>
+      </div>
+
+      <div class="detail-layout">
+        <div class="detail-media">
+          <div class="detail-image-frame">
+            <button class="detail-gallery-nav detail-gallery-prev" type="button" id="detail-gallery-prev" aria-label="Previous product image" hidden>‹</button>
+            <img src="assets/textile/buckle_leather_belt/mens_automatic_buckle_leather_belt_brown.png" alt="Brown Signature Auto Belt" id="detail-image" class="detail-image" />
+            <button class="detail-gallery-nav detail-gallery-next" type="button" id="detail-gallery-next" aria-label="Next product image" hidden>›</button>
+          </div>
+          <div class="detail-thumbs" id="detail-thumbs" hidden></div>
+        </div>
+
+        <div class="detail-content">
+          <p class="detail-category" id="detail-category">Textile Belt</p>
+          <h3 class="detail-title" id="detail-title">Brown Signature Auto Belt</h3>
+          <p class="detail-stock" id="detail-stock">In Stock</p>
+          <p class="detail-description" id="detail-description">
+            Durable everyday product with a clean finish, curated for catalogue enquiries and bulk selection.
+          </p>
+
+          <div class="detail-block" id="detail-color-block">
+            <div class="detail-label-row">
+              <span class="detail-label">Color Selection</span>
+              <span class="detail-selection" id="detail-color-value">Classic Brown</span>
+            </div>
+            <div class="detail-colors" id="detail-colors"></div>
+          </div>
+
+          <div class="detail-block">
+            <div class="detail-label-row">
+              <span class="detail-label">Quantity</span>
+              <span class="detail-selection" id="detail-qty-value">1 unit</span>
+            </div>
+            <div class="detail-qty">
+              <button class="detail-qty-btn" type="button" data-detail-qty="decrease" aria-label="Decrease detail quantity">−</button>
+              <span class="detail-qty-number" id="detail-qty-number">1</span>
+              <button class="detail-qty-btn" type="button" data-detail-qty="increase" aria-label="Increase detail quantity">+</button>
+            </div>
+          </div>
+
+          <div class="detail-block">
+            <span class="detail-label">Product Specifications</span>
+            <div class="detail-specs" id="detail-specs">
+              <div class="detail-spec-item"><span>Size</span><strong>Standard Fit</strong></div>
+              <div class="detail-spec-item"><span>Quality</span><strong>Premium Finish</strong></div>
+              <div class="detail-spec-item"><span>Material</span><strong>Catalogue Grade</strong></div>
+              <div class="detail-spec-item"><span>Packaging</span><strong>Ready for Enquiry</strong></div>
+            </div>
+          </div>
+
+          <div class="detail-actions">
+            <button class="btn btn-primary" type="button" id="detail-add-cart">Add Selected Quantity</button>
+            <a href="mailto:hello@lumiere.store" class="btn btn-ghost">Ask for Full Specs</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== CART ========== -->
+  <section class="section cart-section" id="cart">
+    <div class="container">
+      <div class="section-head">
+        <p class="section-label">Your</p>
+        <h2 class="section-title">Shopping Cart</h2>
+      </div>
+
+      <div class="cart-layout">
+        <div class="cart-items" id="cart-items">
+
+          <div class="cart-item">
+            <img src="https://images.unsplash.com/photo-1549482199-bc1ca6f58502?w=200&q=80" alt="Classic Timepiece" class="cart-item-img" />
+            <div class="cart-item-info">
+              <p class="cart-item-cat">Watches</p>
+              <h4 class="cart-item-name">Classic Timepiece</h4>
+              <p class="cart-item-price">Selected quantity: 1</p>
+            </div>
+            <div class="cart-item-controls">
+              <div class="qty-box">
+                <button class="qty-btn">−</button>
+                <span class="qty-val">1</span>
+                <button class="qty-btn">+</button>
+              </div>
+              <button class="remove-btn">✕ Remove</button>
+            </div>
+          </div>
+
+          <div class="cart-item">
+            <img src="https://images.unsplash.com/photo-1505740420928-5e560c06d30e?w=200&q=80" alt="Premium Headphones" class="cart-item-img" />
+            <div class="cart-item-info">
+              <p class="cart-item-cat">Electronics</p>
+              <h4 class="cart-item-name">Premium Headphones</h4>
+              <p class="cart-item-price">Selected quantity: 1</p>
+            </div>
+            <div class="cart-item-controls">
+              <div class="qty-box">
+                <button class="qty-btn">−</button>
+                <span class="qty-val">1</span>
+                <button class="qty-btn">+</button>
+              </div>
+              <button class="remove-btn">✕ Remove</button>
+            </div>
+          </div>
+
+          <div class="cart-item">
+            <img src="assets/perfume/cool_wave_apparel_parfum/cool_wave_apparel_parfum_100_ml.jpeg" alt="Cool Wave Perfume" class="cart-item-img" />
+            <div class="cart-item-info">
+              <p class="cart-item-cat">Perfumes</p>
+              <h4 class="cart-item-name">Cool Wave Perfume</h4>
+              <p class="cart-item-price">Selected quantity: 2</p>
+            </div>
+            <div class="cart-item-controls">
+              <div class="qty-box">
+                <button class="qty-btn">−</button>
+                <span class="qty-val">2</span>
+                <button class="qty-btn">+</button>
+              </div>
+              <button class="remove-btn">✕ Remove</button>
+            </div>
+          </div>
+
+        </div>
+
+        <div class="cart-summary">
+          <h3 class="summary-title">Cart Summary</h3>
+          <div class="summary-row">
+            <span id="summary-items-label">Selected Items</span>
+            <span>4</span>
+          </div>
+          <div class="summary-row">
+            <span>Stock Status</span>
+            <span class="text-green">Ready to Enquire</span>
+          </div>
+          <div class="summary-row">
+            <span>Pricing</span>
+            <span>Available on request</span>
+          </div>
+          <div class="summary-divider"></div>
+          <div class="summary-row summary-total">
+            <span>Next Step</span>
+            <span>Contact Sales</span>
+          </div>
+
+          <p class="cart-helper-text">Add products to your cart and share the selected quantities with the sales team for pricing and availability.</p>
+          <a href="mailto:hello@lumiere.store" class="btn btn-primary btn-full">Contact Sales →</a>
+          <a href="#categories" class="btn btn-ghost btn-full" style="margin-top:0.75rem">← Continue Shopping</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== FOOTER ========== -->
+  <footer class="site-footer">
+    <div class="footer-top">
+      <div class="container">
+        <div class="footer-grid">
+          <div class="footer-brand">
+            <a href="#home" class="logo logo-light">
+              <span class="logo-mark">✦</span>
+              <span class="logo-text">Teleportz</span>
+            </a>
+            <p class="footer-tagline">Premium products, curated with care. Your destination for quality that endures.</p>
+            <div class="social-links">
+              <a href="#" class="social-link" aria-label="Instagram">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="2" y="2" width="20" height="20" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor" stroke="none"/></svg>
+              </a>
+              <a href="#" class="social-link" aria-label="Twitter/X">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M22 4s-.7 2.1-2 3.4c1.6 10-9.4 17.3-18 11.6 2.2.1 4.4-.6 6-2C3 15.5.5 9.6 3 5c2.2 2.6 5.6 4.1 9 4-.9-4.2 4-6.6 7-3.8 1.1 0 3-1.2 3-1.2z"/></svg>
+              </a>
+              <a href="#" class="social-link" aria-label="Facebook">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"/></svg>
+              </a>
+              <a href="#" class="social-link" aria-label="Pinterest">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M12 2C6.5 2 2 6.5 2 12c0 4.2 2.6 7.8 6.3 9.3-.1-.8-.1-2.1.1-3 .2-.8 1.4-5.8 1.4-5.8s-.4-.7-.4-1.8c0-1.7 1-3 2.2-3 1 0 1.5.8 1.5 1.7 0 1-.7 2.6-1 4-.3 1.2.6 2.1 1.8 2.1 2.1 0 3.7-2.2 3.7-5.4 0-2.8-2-4.8-4.9-4.8-3.3 0-5.3 2.5-5.3 5 0 1 .4 2 .9 2.6.1.1.1.2.1.4l-.3 1.4c-.1.3-.3.4-.6.3-1.7-.8-2.8-3.3-2.8-5.3 0-4.3 3.1-8.2 9-8.2 4.7 0 8.4 3.4 8.4 7.9 0 4.7-3 8.5-7.1 8.5-1.4 0-2.7-.7-3.1-1.6l-.8 3.1c-.3 1.1-1.1 2.6-1.7 3.4.6.2 1.3.3 2 .3 5.5 0 10-4.5 10-10S17.5 2 12 2z"/></svg>
+              </a>
+            </div>
+          </div>
+
+          <div class="footer-col">
+            <h4 class="footer-col-title">Shop</h4>
+            <ul class="footer-links">
+              <li><a href="#">New Arrivals</a></li>
+              <li><a href="#">Best Sellers</a></li>
+              <li><a href="#">Sale Items</a></li>
+            
+              <li><a href="#">All Products</a></li>
+            </ul>
+          </div>
+
+          <div class="footer-col">
+            <h4 class="footer-col-title">Help</h4>
+            <ul class="footer-links">
+              <li><a href="#">Track Your Order</a></li>
+              <li><a href="#">Returns & Refunds</a></li>
+              <li><a href="#">Shipping Info</a></li>
+              <li><a href="#">Size Guide</a></li>
+              <li><a href="#">FAQs</a></li>
+            </ul>
+          </div>
+
+          <div class="footer-col">
+            <h4 class="footer-col-title">Contact</h4>
+            <ul class="footer-contact-list">
+              <li>
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" width="16" height="16"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
+                No 128, 2nd Floor, Ranganath Building, Madiwala, Bangalore - 560068
+              </li>
+              <li>
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" width="16" height="16"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07A19.5 19.5 0 0 1 4.69 12 19.79 19.79 0 0 1 1.61 3.35 2 2 0 0 1 3.6 1.12h3a2 2 0 0 1 2 1.72c.13.96.36 1.9.7 2.81a2 2 0 0 1-.45 2.11L7.91 9.4a16 16 0 0 0 6.29 6.29l1.76-1.84a2 2 0 0 1 2.11-.45c.91.34 1.85.57 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+                +91 7090070987
+              </li>
+              <li>
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" width="16" height="16"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>
+                Teleportz Enterprises.store
+              </li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="footer-bottom">
+      <div class="container">
+        <p>© 2026 Teleportz Enterprieses. All rights reserved. Crafted with care.</p>
+        <div class="footer-legal">
+          <a href="#">Privacy Policy</a>
+          <a href="#">Terms of Service</a>
+          <a href="#">Sitemap</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    (function () {
+      const outOfStockProducts = new Set([
+        'Tan Classic Buckle Belt',
+        'Crimson Ivory Gold Tassel Trio',
+        'Perfume Edition 08',
+        'White Oud',
+        'Patek Nautilus Close-Up',
+        'Universal Sync Cable',
+        'Bag Style 12',
+        'Bag Style 28',
+        'Fruit Combo Collection',
+        'Unicorn Bottle Set Lavender'
+      ]);
+
+      function parsePrice(text) {
+        return Number(String(text).replace(/[^\d]/g, '')) || 0;
+      }
+
+      function createQuantityMarkup() {
+        return `
+          <div class="catalog-qty" aria-label="Quantity selector">
+            <button class="catalog-qty-btn" type="button" data-catalog-qty="decrease" aria-label="Decrease quantity">−</button>
+            <span class="catalog-qty-val">1</span>
+            <button class="catalog-qty-btn" type="button" data-catalog-qty="increase" aria-label="Increase quantity">+</button>
+          </div>`;
+      }
+
+      function initializeProductCards(scope = document) {
+        const productCards = scope.querySelectorAll('.product-card');
+
+        productCards.forEach((card) => {
+          const footer = card.querySelector('.product-footer');
+          if (!footer) return;
+
+          const priceCurrent = card.querySelector('.price-current');
+          const priceText = priceCurrent?.textContent.trim() || '';
+          if (!card.dataset.price && priceText) {
+            card.dataset.price = String(parsePrice(priceText));
+          }
+          if (/coming soon/i.test(priceText)) {
+            card.dataset.comingSoon = 'true';
+          }
+
+          const existingQty = footer.querySelector('.catalog-qty');
+          if (existingQty) return;
+
+          const productPrice = footer.querySelector('.product-price');
+          if (productPrice) {
+            productPrice.outerHTML = createQuantityMarkup();
+          } else {
+            footer.insertAdjacentHTML('afterbegin', createQuantityMarkup());
+          }
+        });
+      }
+
+      function isOutOfStock(card) {
+        const name = card.querySelector('.product-name')?.textContent.trim() || '';
+        const isComingSoon = card.dataset.comingSoon === 'true' || /view more/i.test(card.querySelector('.btn-cart')?.textContent || '');
+        return outOfStockProducts.has(name) || isComingSoon;
+      }
+
+      function applyStockStatus(scope = document) {
+        const productCards = scope.querySelectorAll('.product-card');
+
+        productCards.forEach((card) => {
+          const info = card.querySelector('.product-info');
+          const footer = card.querySelector('.product-footer');
+          const actionButton = card.querySelector('.btn-cart');
+          const quantityButtons = card.querySelectorAll('.catalog-qty-btn');
+          if (!info || !footer || !actionButton) return;
+
+          const outOfStock = isOutOfStock(card);
+          
+          if (outOfStock) {
+            actionButton.textContent = 'Out of Stock';
+            actionButton.disabled = true;
+            actionButton.setAttribute('aria-disabled', 'true');
+            quantityButtons.forEach((button) => {
+              button.disabled = true;
+            });
+          } else if (/view more/i.test(actionButton.textContent.trim()) === false) {
+            actionButton.textContent = 'Add to Cart';
+            actionButton.disabled = false;
+            actionButton.removeAttribute('aria-disabled');
+            quantityButtons.forEach((button) => {
+              button.disabled = false;
+            });
+          }
+        });
+      }
+
+      const categoryLinks = document.querySelectorAll('[data-category-target]');
+      const panels = document.querySelectorAll('[data-category-panel]');
+      const detailSection = document.getElementById('product-detail');
+      const detailImage = document.getElementById('detail-image');
+      const detailThumbs = document.getElementById('detail-thumbs');
+      const detailGalleryPrev = document.getElementById('detail-gallery-prev');
+      const detailGalleryNext = document.getElementById('detail-gallery-next');
+      const detailCategory = document.getElementById('detail-category');
+      const detailTitle = document.getElementById('detail-title');
+      const detailStock = document.getElementById('detail-stock');
+      const detailDescription = document.getElementById('detail-description');
+      const detailColorBlock = document.getElementById('detail-color-block');
+      const detailColors = document.getElementById('detail-colors');
+      const detailColorValue = document.getElementById('detail-color-value');
+      const detailQtyNumber = document.getElementById('detail-qty-number');
+      const detailQtyValue = document.getElementById('detail-qty-value');
+      const detailSpecs = document.getElementById('detail-specs');
+      const detailAddCart = document.getElementById('detail-add-cart');
+      let activeDetailCard = null;
+      let activeDetailColor = '';
+      let activeDetailGallery = [];
+      let activeDetailGalleryIndex = 0;
+
+      const detailPresets = {
+        'Bags': {
+          colors: [],
+          description: 'A structured carry style designed for daily use, gifting, and catalogue selections with a polished silhouette.',
+          specs: {
+            Size: 'Medium Carry',
+            Quality: 'Reinforced Stitching',
+            Material: 'Premium Synthetic Finish',
+            Usage: 'Everyday / Travel'
+          }
+        },
+        'Perfumes': {
+          colors: [],
+          description: 'Elegant fragrance presentation suitable for gifting, personal care catalogues, and premium shelf display.',
+          specs: {
+            Size: '100 ml Class',
+            Quality: 'Long-Lasting Blend',
+            Material: 'Glass Bottle',
+            Usage: 'Daily / Occasion Wear'
+          }
+        },
+        'Electronics': {
+          colors: [],
+          description: 'Compact electronic accessory built for catalogue enquiries, utility-focused use, and durable handling.',
+          specs: {
+            Size: 'Compact Form',
+            Quality: 'Reliable Build',
+            Material: 'ABS + Alloy Finish',
+            Usage: 'Portable Everyday Use'
+          }
+        },
+        'Textile Belt': {
+          colors: [],
+          description: 'A refined textile accessory with balanced durability and finish, suited for everyday use and gifting assortments.',
+          specs: {
+            Size: 'Free Size',
+            Quality: 'Premium Weave',
+            Material: 'Textile + Metal Trim',
+            Usage: 'Formal / Casual'
+          }
+        },
+        'Textile Socks': {
+          colors: [],
+          description: 'Soft textile essentials designed for comfort, repeat wear, and attractive catalogue bundling.',
+          specs: {
+            Size: 'Stretch Fit',
+            Quality: 'Soft Knit',
+            Material: 'Cotton Blend',
+            Usage: 'Daily Comfort'
+          }
+        },
+        'Textile Scarves': {
+          colors: [],
+          description: 'Decorative textile set with elevated visual detail for festive wear, gifting, and premium presentation.',
+          specs: {
+            Size: 'Set of 3',
+            Quality: 'Decorative Finish',
+            Material: 'Soft Woven Fabric',
+            Usage: 'Festive / Styling'
+          }
+        },
+        'Personal Care': {
+          colors: [],
+          description: 'Personal care product line with attractive shelf appeal, gift-friendly presentation, and everyday usability.',
+          specs: {
+            Size: 'Retail Pack',
+            Quality: 'Daily Care Grade',
+            Material: 'Skin-Friendly Formula',
+            Usage: 'Bath / Personal Care'
+          }
+        },
+        'Plastic Items': {
+          colors: [],
+          description: 'Lightweight household utility piece made for repeat use, bright display, and practical catalogue grouping.',
+          specs: {
+            Size: 'Multi-Size Variant',
+            Quality: 'Reusable Quality',
+            Material: 'Food-Grade Plastic',
+            Usage: 'Storage / Utility'
+          }
+        }
+      };
+
+      function getDetailPreset(category) {
+        return detailPresets[category] || {
+          colors: [],
+          description: 'Catalogue-ready product presentation with practical use, quality finish, and flexible quantity selection.',
+          specs: {
+            Size: 'Standard Variant',
+            Quality: 'Premium Finish',
+            Material: 'Curated Material',
+            Usage: 'General Purpose'
+          }
+        };
+      }
+
+      function renderDetailColors(colors, selectedName) {
+        if (!detailColors) return;
+        if (detailColorBlock) {
+          detailColorBlock.hidden = !colors.length;
+        }
+        if (!colors.length) {
+          detailColors.innerHTML = '';
+          if (detailColorValue) detailColorValue.textContent = '';
+          return;
+        }
+        detailColors.innerHTML = colors.map((color) => `
+          <button class="detail-color-btn ${color.name === selectedName ? 'is-active' : ''}" type="button" data-detail-color="${color.name}">
+            <span class="detail-color-swatch" style="background:${color.value}"></span>
+            <span class="detail-color-name">${color.name}</span>
+          </button>
+        `).join('');
+      }
+
+      function renderDetailSpecs(specs) {
+        if (!detailSpecs) return;
+        detailSpecs.innerHTML = Object.entries(specs).map(([label, value]) => `
+          <div class="detail-spec-item"><span>${label}</span><strong>${value}</strong></div>
+        `).join('');
+      }
+
+      function slugifyAssetSegment(value) {
+        return String(value || '')
+          .toLowerCase()
+          .replace(/[’'`]/g, '')
+          .replace(/[–—-]/g, ' ')
+          .replace(/&/g, ' ')
+          .replace(/[^a-z0-9]+/g, '_')
+          .replace(/^_+|_+$/g, '');
+      }
+
+      function normalizeLegacyAssetPath(path) {
+        if (!path || /^https?:\/\//i.test(path) || /^data:/i.test(path)) return path;
+
+        const normalizedPath = String(path).replace(/\\/g, '/').replace(/^\.?\//, '');
+        if (/^assets\//i.test(normalizedPath)) return normalizedPath;
+
+        const segments = normalizedPath.split('/').filter(Boolean);
+        if (segments.length < 2) return normalizedPath;
+
+        const categoryAliases = {
+          'personal-care': 'personal_care'
+        };
+
+        const directoryAliases = {
+          bags: {
+            big_transprant_jute_bag: 'big_transparent_jute_bag'
+          },
+          electronics: {
+            'wireless_neckband_earphones_e_100_220': 'wireless_neckband_earphones_e_100_220'
+          },
+          perfume: {
+            cool_wave_apparel_parfum: 'cool_wave_apparel _parfum'
+          },
+          textile: {
+            ck_premium_cotton_ankle_socks_pack_of_3_grey_olive_green_navy_blue: 'ck_premium_cotton_ankle_socks_pack_of_3_grey_olive_green',
+            classic_cotton_ankle_socks_pack_of_3_navy_blue_charcoal_grey_light_grey: 'classic_cotton_ankle_socks_pack_of_3_navy_blue_charcoal',
+            jockey_premium_ankle_socks_3_color_combo_black_dark_grey_navy_blue: 'jockey_premium_ankle_socks_3_color_combo_black_dark_grey',
+            levis_premium_cotton_ankle_socks_3_pair_combo_pack: 'levis_premium_cotton_ankle_socks_3_pair_combo',
+            polo_premium_cotton_ankle_socks_3_color_combo_black_navy_grey: 'polo_premium_cotton_ankle_socks_3_color_combo_black',
+            quality_1_nike_premium_dri_fit_ankle_socks_multi_color_pack_3_pairs: 'quality_1_nike_premium_dri_fit_ankle_socks_multi_color_pack'
+          }
+        };
+
+        const fileAliases = {
+          'bags/big_transparent_jute_bag/big_transprant_jute_bag.png': 'big_transparent_jute_bag.png',
+          'electronics/20_pack_spiral_cable_protector_multi_color_usb_cable_saver_set/20_pack_spiral_cable_protectors_7_color_anti_fray_wire_protection_set.jpg': '20_pack_spiral_cable_protectors_7_color_anti_fray_wire.jpg',
+          'electronics/20_pack_spiral_cable_protector_multi_color_usb_cable_saver_set/cable_protector_spiral_wraps_professional_anti_break_wire_protectors.jpg': 'cable_protector_spiral_wraps_professional_anti_break_wire.jpg',
+          'electronics/20_pack_spiral_cable_protector_multi_color_usb_cable_saver_set/spiral_cable_protectors_green_orange_grey_black_blue.png': 'spiral_cable_protector_green_orange_grey_black.png',
+          'electronics/20_pack_spiral_cable_protector_multi_color_usb_cable_saver_set/spiral_cable_protectors_orange_grey_black_green.png': 'spiral_cable_protector_orange_grey_black_green.png',
+          'electronics/20_pack_spiral_cable_protector_multi_color_usb_cable_saver_set/spiral_cable_protectors_yellow_blue_black_orange.png': 'spiral_cable_protector_yellow_orange_black_blue (1).png',
+          'electronics/20_pack_spiral_cable_protector_multi_color_usb_cable_saver_set/spiral_cable_protectors_yellow_orange_black_blue.png': 'spiral_cable_protector_yellow_orange_black_blue (2).png',
+          'electronics/3_in_1_multi_charging_cable/3_in_1_fast_charging_cable_white_edition_usb_a_to_type_c_lightning_micro_usb.jpeg': '3_in_1_fast_charging_cable_white_edition_usb_a_to_type_c.jpeg',
+          'electronics/3_in_1_multi_charging_cable/3_in_1_multi_charging_cable_black_color_usb_a_to_micro_usb_type_c_lightning.png': '3_in_1_multi_charging_cable_black_color_usb_a_to_micro.png',
+          'electronics/3_in_1_multi_charging_cable/premium_3_in_1_fast_charging_cable_red_edition_usb_a_to_type_c_lightning_micro_usb.png': 'premium_3_in_1_fast_charging_cable_red_edition.png',
+          'electronics/c1750_550_headphone/trd_wireless_over_ear_headphones_premium_black_edition_front_view.png': 'trd_wireless_over_ear_headphones_premium_black.png',
+          'electronics/c1750_550_headphone/trd_wireless_over_ear_headphones_premium_black_edition_side_view.jpg': 'trd_wireless_over_ear_headphones_premium_black_3.jpg',
+          'electronics/c1750_550_headphone/trd_wireless_over_ear_headphones_premium_black_edition_back_side_view': 'trd_wireless_over_ear_headphones_premium_black_2.png',
+          'electronics/e_220_220/trd_elite_bluetooth_neckband_earphones_model_e_220.jpg': 'trd_elite_bluetooth_neckband_earphones.jpg',
+          'electronics/m_141_220/wireless_neckband_earphones_matte_black_edition_back_side_view.png': 'wireless_neckband_earphones_matte_black_1.png',
+          'electronics/m_141_220/wireless_neckband_earphones_matte_black_edition_front_view.png': 'wireless_neckband_earphones_matte_black_2.png',
+          'electronics/m_141_220/wireless_neckband_earphones_matte_black_edition_side_view.jpg': 'wireless_neckband_earphones_matte_black_3.jpg',
+          'electronics/m_15_250/wireless_neckband_earphones_classic_black_edition.jpg': 'wireless_neckband_earphones_classic_black.jpg',
+          'electronics/m_150_480/wireless_neckband_earphones_graphite_black_edition.jpeg': 'wireless_neckband_earphones_graphite_black.jpeg',
+          'electronics/p_230_950_power_bank/trp_ultra_fast_power_bank_20000mah_22_5w_front_view.jpg': 'trp_ultra_fast_power_bank_20000mah_225w_front.jpg',
+          'electronics/p_230_950_power_bank/trp_ultra_fast_power_bank_20000mah_22_5w_side_view.jpg': 'TRP Ultra Fast Power Bank (20000mAh, 22.5W) Side view.jpg',
+          'electronics/p_400_680_power_bank/multi_cable_power_bank_all_in_one_edition.png': 'multi_cable_power_bank_all_in_one_edition_2.png',
+          'electronics/p_400_680_power_bank/multi_cable_power_bank_all_in_one_edition_one_power_bank_all_your_devices.jpeg': 'multi_cable_power_bank_all_in_one_edition_1.jpeg',
+          'electronics/r_002_450_earbuds/cool_wireless_earbuds_black_edition.jpg': 'cool_wireless_earbuds_black_edition_.jpg',
+          'electronics/type_c_to_35mm_audio_jack_adapter/ype_c_to_3_5mm_audio_adapter_cable_black_color.jpg': 'type_c_to_35mm_audio_adapter_cable_black_color.jpg',
+          'electronics/type_c_to_35mm_audio_jack_adapter/ype_c_to_3_5mm_audio_adapter_cable_premium_edition_white_color.jpg': 'type_c_to_35mm_audio_adapter_cable_premium_white_edition.jpg',
+          'electronics/type_c_to_35mm_audio_jack_adapter/ype_c_to_3_5mm_audio_adapter_cable_premium_edition.jpg': 'type_c_to_35mm_audio_adapter_cable_premium_edition.png',
+          'electronics/type_c_to_35mm_audio_jack_adapter/ype_c_to_3_5mm_audio_adapter_cable_white_color.jpg': 'type_c_to_35mm_audio_adapter_cable_white_color.jpg',
+          'electronics/type_c_to_35mm_audio_jack_adapter/ype_c_to_3_5mm_audio_adapter_cable_white_color.png': 'type_c_to_35mm_audio_adapter_cable_white_edition.png',
+          'electronics/xr_600_650_smart_watch/smartwatch_square_dial_black_wearable_smartwatch.jpg': 'smartwatch_square_dial_black_wearable_smartwatch.jpg',
+          'electronics/xr_600_650_smart_watch/smartwatch_square_dial_black.jpg': 'smartwatch_square_dial_black.jpg',
+          'perfume/attarful_apparel_parfum/attarful_apparel_parfum_100_ml_front_view.png': 'attarful_apparel_parfum_100_ml _front_view.png',
+          'perfume/attarful_apparel_parfum/attarful_apparel_parfum_100_ml_back_side_view.png': 'attarful_apparel_parfum_100_ml_ back_side_view.png',
+          'perfume/attarful_apparel_parfum/attarful_apparel_parfum_100_ml_side_view.png': 'attarful_apparel_parfum_100_ml_ side_view.png',
+          'perfume/bella_vita_luxury_ceo_man_eau_de_parfum/bella_vita_luxury_skai_aquatic_eau_de_cologne_100_ml.png': 'bella_vita Luxury_skai_aquatic_eau_de_cologne_100_ml.png',
+          'perfume/bella_vita_luxury_ceo_man_eau_de_parfum/bella_vita_luxury_white_oud_eau_de_parfum_100_ml.png': 'bella_vita_luxury_white_oud_eau_de_parfum_100 _ml.png',
+          'perfume/jagler_original_apparel_parfum/jagluer_original_black_apparel_parfum_100_ml.png': 'jagluer_original_black _apparel_parfum_100_ml.png',
+          'perfume/javadhu_apparel_parfum/javadhu_apparel_parfum_100_ml.png': 'javadhu_apparel_aarfum_100_ml.png',
+          'perfume/jmd_apparel_parfum/jmd_cr7_apparel_parfum_100_ml.png': 'jmd_cr7_apparel_parfum_100 ml.png',
+          'perfume/perfume_11.jpeg': 'cool_wave_apparel _parfum/cool_wave_apparel_parfum_100_ml.jpeg',
+          'textile/elegant_twisted_cotton_dupatta_set_3_colors_combo/designer_decorative_fabric_tassel_set_gold_navy_blue_green.jpeg': 'designer_decorative_fabric_tassel_set_gold_navy_blue.jpeg',
+          'textile/classic_cotton_ankle_socks_pack_of_3_navy_blue_charcoal/unisex_cotton_ankle_socks_pack_of_3_navy_blue_dark_grey_white.jpg': 'unisex_cotton_ankle_socks_pack_of_3_navy_blue_dark_grey.jpg',
+          'textile/premium_printed_cotton_handkerchiefs_8_piece_set/premium_printed_cotton_handkerchiefs_8_piece_pack.png': 'premium_printed_cotton_scarf_8_piece_pack.png',
+          'textile/premium_printed_cotton_handkerchiefs_8_piece_set/colorful_printed_cotton_handkerchiefs_7_piece_pack.png': 'colorful_printed_cotton_scarf_7_piece_pack.png',
+          'textile/quality_1_nike_premium_dri_fit_ankle_socks_multi_color_pack/nike_dri_fit_ankle_socks_pack_of_3_black_grey_navy.png': 'nike_dri_fit_ankle_socks_pack_of_3_black_grey.png',
+          'textile/textile_01.png': 'buckle_leather_belt/mens_automatic_buckle_leather_belt_brown.png'
+        };
+
+        const rawCategory = segments[0].toLowerCase();
+        const category = categoryAliases[rawCategory] || rawCategory;
+
+        if (segments.length === 2) {
+          const standaloneFile = segments[1];
+          const extension = standaloneFile.includes('.') ? `.${standaloneFile.split('.').pop().toLowerCase()}` : '';
+          const baseName = extension ? standaloneFile.slice(0, -extension.length) : standaloneFile;
+          const fileKey = `${category}/${slugifyAssetSegment(baseName)}${extension}`;
+          const aliasedStandalone = fileAliases[fileKey];
+          if (aliasedStandalone) {
+            return `assets/${category}/${aliasedStandalone}`;
+          }
+          return `assets/${category}/${slugifyAssetSegment(baseName)}${extension}`;
+        }
+
+        const fileName = segments.pop();
+        const directoryName = segments.slice(1).join('/');
+        const extension = fileName.includes('.') ? `.${fileName.split('.').pop().toLowerCase()}` : '';
+        const baseName = extension ? fileName.slice(0, -extension.length) : fileName;
+
+        const directoryKey = slugifyAssetSegment(directoryName);
+        const resolvedDirectory = directoryAliases[category]?.[directoryKey] || directoryKey;
+        const fileKey = `${category}/${resolvedDirectory}/${slugifyAssetSegment(baseName)}${extension}`;
+        const aliasedFile = fileAliases[fileKey] || `${slugifyAssetSegment(baseName)}${extension}`;
+
+        return `assets/${category}/${resolvedDirectory}/${aliasedFile}`;
+      }
+
+      function toSafeImageSrc(path) {
+        if (!path || /^https?:\/\//i.test(path) || /^data:/i.test(path)) return path;
+        try {
+          return encodeURI(normalizeLegacyAssetPath(path));
+        } catch (error) {
+          return path;
+        }
+      }
+
+      function normalizeGalleryEntries(gallery) {
+        return (gallery || []).map((image) => ({
+          ...image,
+          src: normalizeLegacyAssetPath(image.src)
+        }));
+      }
+
+      function escapeHtml(value) {
+        return String(value || '').replace(/[&<>"']/g, (char) => ({
+          '&': '&amp;',
+          '<': '&lt;',
+          '>': '&gt;',
+          '"': '&quot;',
+          "'": '&#39;'
+        }[char]));
+      }
+
+      function formatAssetNameFromPath(path) {
+        const fileName = String(path || '').split('/').pop()?.split('\\').pop() || '';
+        const baseName = fileName.replace(/\.[a-z0-9]+$/i, '').replace(/\s*\(\d+\)\s*$/g, '');
+        return baseName
+          .replace(/[_-]+/g, ' ')
+          .replace(/\s+/g, ' ')
+          .trim()
+          .replace(/\b\w/g, (char) => char.toUpperCase()) || 'Product Image';
+      }
+
+      function getGalleryImageName(image, productName = '') {
+        const altName = String(image?.alt || '').trim();
+        if (altName && altName.toLowerCase() !== String(productName || '').trim().toLowerCase()) {
+          return altName;
+        }
+        return formatAssetNameFromPath(image?.src) || productName || 'Product Image';
+      }
+
+      function normalizeProductCollection(products) {
+        return (products || []).map((product) => ({
+          ...product,
+          path: normalizeLegacyAssetPath(product.path),
+          gallery: normalizeGalleryEntries(product.gallery)
+        }));
+      }
+
+      function updateDetailGalleryImage() {
+        if (!detailImage || !activeDetailGallery.length) return;
+        const currentImage = activeDetailGallery[activeDetailGalleryIndex];
+        const currentImageName = currentImage.name || currentImage.alt || formatAssetNameFromPath(currentImage.src);
+        detailImage.src = toSafeImageSrc(currentImage.src);
+        detailImage.alt = currentImageName;
+        if (detailTitle) detailTitle.textContent = currentImageName;
+
+        if (detailThumbs) {
+          detailThumbs.querySelectorAll('.detail-thumb').forEach((button, index) => {
+            button.classList.toggle('is-active', index === activeDetailGalleryIndex);
+          });
+        }
+
+        const hasMultipleImages = activeDetailGallery.length > 1;
+        if (detailGalleryPrev) detailGalleryPrev.hidden = !hasMultipleImages;
+        if (detailGalleryNext) detailGalleryNext.hidden = !hasMultipleImages;
+      }
+
+      function renderDetailGallery(images) {
+        activeDetailGallery = images.length ? images : [];
+        activeDetailGalleryIndex = 0;
+
+        if (detailThumbs) {
+          const hasMultiple = activeDetailGallery.length > 1;
+          detailThumbs.innerHTML = activeDetailGallery.map((image, index) => `
+            <button class="detail-thumb ${index === 0 ? 'is-active' : ''}" type="button" data-detail-thumb="${index}" aria-label="Show ${escapeHtml(image.name || image.alt || `image ${index + 1}`)}" title="${escapeHtml(image.name || image.alt || `Image ${index + 1}`)}">
+              <img src="${toSafeImageSrc(image.src)}" alt="${escapeHtml(image.name || image.alt || `Image ${index + 1}`)}" />
+            </button>
+          `).join('');
+          detailThumbs.hidden = !hasMultiple;
+        }
+
+        updateDetailGalleryImage();
+      }
+
+      function openProductDetail(card) {
+        if (!card || !detailSection) return;
+        const image = card.querySelector('.product-img-wrap img');
+        const category = card.querySelector('.product-category')?.textContent.trim() || 'Catalogue';
+        const name = card.querySelector('.product-name')?.textContent.trim() || 'Product';
+        const stock = card.querySelector('.product-stock')?.textContent.trim() || 'In Stock';
+        const qty = Number(card.querySelector('.catalog-qty-val')?.textContent || 1);
+        const preset = getDetailPreset(category);
+        const galleryAttr = card.dataset.detailGallery;
+        let galleryImages = [];
+
+        activeDetailCard = card;
+        activeDetailColor = preset.colors[0]?.name || '';
+
+        if (galleryAttr) {
+          try {
+            galleryImages = JSON.parse(decodeURIComponent(galleryAttr));
+          } catch (error) {
+            galleryImages = [];
+          }
+        }
+
+        if (!galleryImages.length && image) {
+          galleryImages = [{
+            src: image.getAttribute('src'),
+            alt: image.getAttribute('alt') || name
+          }];
+        }
+
+        galleryImages = galleryImages.map((galleryImage) => ({
+          ...galleryImage,
+          name: getGalleryImageName(galleryImage, name)
+        }));
+
+        renderDetailGallery(galleryImages);
+        if (detailCategory) detailCategory.textContent = category;
+
+        detailSection.style.display = 'block';
+        detailSection.classList.add('is-open');
+
+        if (detailStock) {
+          detailStock.textContent = stock;
+          detailStock.className = `detail-stock ${/out of stock/i.test(stock) ? 'stock-out' : 'stock-in'}`;
+        }
+        if (detailDescription) detailDescription.textContent = preset.description;
+        if (detailColorValue) detailColorValue.textContent = activeDetailColor;
+        if (detailQtyNumber) detailQtyNumber.textContent = String(qty);
+        if (detailQtyValue) detailQtyValue.textContent = `${qty} unit${qty === 1 ? '' : 's'}`;
+
+        renderDetailColors(preset.colors, activeDetailColor);
+        renderDetailSpecs(preset.specs);
+        detailSection.scrollIntoView({ behavior: 'smooth', block: 'start' });
+      }
+
+      window.openProductDetail = openProductDetail;
+
+      document.querySelectorAll('img[src]').forEach((imageEl) => {
+        const rawSrc = imageEl.getAttribute('src');
+        if (!rawSrc) return;
+        imageEl.setAttribute('src', toSafeImageSrc(rawSrc));
+      });
+
+      const detailBackBtn = document.getElementById('detail-back-btn');
+      if (detailBackBtn) {
+        detailBackBtn.addEventListener('click', () => {
+          const openPanel = document.querySelector('[data-category-panel].is-open');
+          const target = openPanel || document.getElementById('categories');
+          if (target) target.scrollIntoView({ behavior: 'smooth', block: 'start' });
+        });
+      }
+
+      if (detailGalleryPrev) {
+        detailGalleryPrev.addEventListener('click', () => {
+          if (activeDetailGallery.length <= 1) return;
+          activeDetailGalleryIndex = (activeDetailGalleryIndex - 1 + activeDetailGallery.length) % activeDetailGallery.length;
+          updateDetailGalleryImage();
+        });
+      }
+
+      if (detailGalleryNext) {
+        detailGalleryNext.addEventListener('click', () => {
+          if (activeDetailGallery.length <= 1) return;
+          activeDetailGalleryIndex = (activeDetailGalleryIndex + 1) % activeDetailGallery.length;
+          updateDetailGalleryImage();
+        });
+      }
+
+      function openCategory(targetId) {
+        // Only proceed if targetId is provided and valid
+        if (!targetId) return;
+        
+        // Reset and close product detail section if open
+        if (detailSection) {
+          detailSection.style.display = 'none';
+          detailSection.classList.remove('is-open');
+        }
+        
+        // Reset active detail card and gallery
+        activeDetailCard = null;
+        activeDetailGallery = [];
+        activeDetailGalleryIndex = 0;
+        activeDetailColor = '';
+
+        // Close all category panels first
+        panels.forEach((panel) => {
+          panel.style.display = 'none';
+          panel.classList.remove('is-open');
+        });
+
+        // Open the target category panel
+        const targetPanel = document.getElementById(targetId);
+        if (targetPanel) {
+          targetPanel.style.display = 'block';
+          targetPanel.classList.add('is-open');
+          targetPanel.scrollIntoView({ behavior: 'smooth', block: 'start' });
+        }
+
+        // Update active category links
+        categoryLinks.forEach((link) => {
+          link.classList.toggle('active-category', link.dataset.categoryTarget === targetId);
+        });
+      }
+
+      // Use event delegation to avoid conflicts
+      document.addEventListener('click', function(event) {
+        const categoryLink = event.target.closest('[data-category-target]');
+        if (categoryLink) {
+          event.preventDefault();
+          const targetId = categoryLink.dataset.categoryTarget;
+          openCategory(targetId);
+        }
+      });
+
+      const bagsGrid = document.getElementById('bags-grid');
+      if (bagsGrid) {
+        const bagProducts = normalizeProductCollection([
+          {
+            path: 'assets/bags/wb_wild_bags_shoulder_sling_bags/wb_wild_bags_compact_sling_bag_blue_edition.png',
+            category: 'Bags',
+            name: 'Wild Bags Compact Sling',
+            gallery: [
+              { src: 'assets/bags/wb_wild_bags_shoulder_sling_bags/wb_wild_bags_compact_sling_bag_blue_edition.png', alt: 'wb_wild_bags_compact_sling_bag_blue_edition' },
+              { src: 'assets/bags/wb_wild_bags_shoulder_sling_bags/wb_wild_bags_shoulder_sling_bag_mustard_yellow_front_view.png', alt: 'wb_wild_bags_shoulder_sling_bag_mustard_yellow_front_view' },
+              { src: 'assets/bags/wb_wild_bags_shoulder_sling_bags/wb_wild_bags_shoulder_sling_bag_mustard_yellow.png', alt: 'wb_wild_bags_shoulder_sling_bag_mustard_yellow' },
+              { src: 'assets/bags/wb_wild_bags_shoulder_sling_bags/wb_wild_bags_shoulder_sling_bag_mustard_yellow_inside_view.png', alt: 'wb_wild_bags_shoulder_sling_bag_mustard_yellow_inside_view' },
+              { src: 'assets/bags/wb_wild_bags_shoulder_sling_bags/wb_wild_bags_shoulder_tote_sling_bag_navy_blue_edition.png', alt: 'wb_wild_bags_shoulder_tote_sling_bag_navy_blue_edition' },
+              { src: 'assets/bags/wb_wild_bags_shoulder_sling_bags/wb_wild_bags_grey_sling_bag.png', alt: 'wb_wild_bags_grey_sling_bag' },
+              { src: 'assets/bags/wb_wild_bags_shoulder_sling_bags/wb_wild_bags_blue_sling_bag.png', alt: 'wb_wild_bags_blue_sling_bag' },
+              { src: 'assets/bags/wb_wild_bags_shoulder_sling_bags/wb_wild_bags_black_sling_bag.png', alt: 'wb_wild_bags_black_sling_bag' },
+             ]
+          },
+          {
+            path: 'assets/bags/adventure_pro_large_capacity_travel_backpack/adventure_pro_travel_backpack_22_large_capacity.jpeg',
+            category: 'Bags',
+            name: 'Adventure Pro Large Capacity Travel Backpack',
+            gallery: [
+              { src: 'assets/bags/adventure_pro_large_capacity_travel_backpack/adventure_pro_travel_backpack_22_large_capacity.jpeg', alt: 'Adventure Pro Travel Backpack front view' },
+              { src: 'assets/bags/adventure_pro_large_capacity_travel_backpack/adventure_pro_travel_backpack_side_view.jpg', alt: 'Adventure Pro Travel Backpack side view' },
+              { src: 'assets/bags/adventure_pro_large_capacity_travel_backpack/adventure_pro_travel_backpack_back_side_view.jpg', alt: 'Adventure Pro Travel Backpack back side view' },
+              { src: 'assets/bags/adventure_pro_large_capacity_travel_backpack/adventure_pro_travel_backpack_bottom_side_view.jpg', alt: 'Adventure Pro Travel Backpack bottom side view' },
+              { src: 'assets/bags/adventure_pro_large_capacity_travel_backpack/adventure_pro_travel_backpack_inside_side_view.jpg', alt: 'Adventure Pro Travel Backpack inside side view' },
+            ]
+          },
+          {
+            path: 'assets/bags/athletic_grey_multi_compartment_backpack/silecon_active_sport_backpack_front_view_grey.png',
+            category: 'Bags',
+            name: 'Athletic Grey Multi-Compartment Backpack',
+            gallery: [
+              { src: 'assets/bags/athletic_grey_multi_compartment_backpack/silecon_active_sport_backpack_front_view_grey.png', alt: 'Athletic Grey Backpack front view' },
+              { src: 'assets/bags/athletic_grey_multi_compartment_backpack/silecon_active_sport_backpack_side_view_grey.png', alt: 'Athletic Grey Backpack side view' },
+              { src: 'assets/bags/athletic_grey_multi_compartment_backpack/silecon_active_sport_backpack_back_side_view_grey.png', alt: 'Athletic Grey Backpack back side view' },
+              { src: 'assets/bags/athletic_grey_multi_compartment_backpack/silecon_active_sport_backpack_bottom_view_grey.png', alt: 'Athletic Grey Backpack bottom side view' },
+              { src: 'assets/bags/athletic_grey_multi_compartment_backpack/silecon_active_sport_backpack_inside_view_grey.png', alt: 'Athletic Grey Backpack inside view' }
+            ]
+          },
+          {
+            path: 'assets/bags/big_transparent_jute_bag/big_transparent_jute_bag.png',
+            category: 'Bags',
+            name: 'Big Transparent Jute Bag',
+            gallery: [
+              { src: 'assets/bags/big_transparent_jute_bag/big_transparent_jute_bag.png', alt: 'Big Transparent Jute Bag main view' },
+              { src: 'assets/bags/big_transparent_jute_bag/small_transparent_jute_bag.png', alt: 'Big Transparent Jute Bag alternate view' }
+            ]
+          },
+          {
+            path: 'assets/bags/cherry_blossom_printed_travel_tote_bag/cherry_blossom_printed_travel_tote_bag.png',
+            category: 'Bags',
+            name: 'Cherry Blossom Printed Travel Tote Bag',
+            gallery: [
+              { src: 'assets/bags/cherry_blossom_printed_travel_tote_bag/cherry_blossom_printed_travel_tote_bag.png', alt: 'Cherry Blossom Printed Travel Tote Bag main view' },
+              { src: 'assets/bags/cherry_blossom_printed_travel_tote_bag/elegant_vintage_floral_travel_tote_bag.png', alt: 'Cherry Blossom tote vintage floral view' },
+              { src: 'assets/bags/cherry_blossom_printed_travel_tote_bag/floral_lemon_print_travel_handbag_blue_yellow.png', alt: 'Cherry Blossom tote floral lemon view' },
+              { src: 'assets/bags/cherry_blossom_printed_travel_tote_bag/minimal_floral_print_travel_handbag_light_blue_white.jpeg', alt: 'Cherry Blossom tote minimal floral view' },
+              { src: 'assets/bags/cherry_blossom_printed_travel_tote_bag/trendy_pink_food_print_travel_tote_bag.png', alt: 'Cherry Blossom tote pink print view' }
+            ]
+          },
+          {
+            path: 'assets/bags/classic_woven_pattern_leather_handbag/classic_checkered_woven_handbag_red_beige.jpeg',
+            category: 'Bags',
+            name: 'Classic Woven Pattern Leather Handbag',
+            gallery: [
+              { src: 'assets/bags/classic_woven_pattern_leather_handbag/classic_checkered_woven_handbag_red_beige.jpeg', alt: 'Classic Woven Pattern Leather Handbag front view' },
+              { src: 'assets/bags/classic_woven_pattern_leather_handbag/classic_woven_pattern_handbag_brown_beige.jpeg', alt: 'Classic Woven Pattern Leather Handbag checkered view' },
+              { src: 'assets/bags/classic_woven_pattern_leather_handbag/elegant_woven_texture_handbag_brown_tan.jpeg', alt: 'Classic Woven Pattern Leather Handbag stripe view' },
+              { src: 'assets/bags/classic_woven_pattern_leather_handbag/elegant_woven_stripe_handbag_maroon_tan.jpeg', alt: 'Classic Woven Pattern Leather Handbag texture view' }
+            ]
+          },
+          {
+            path: 'assets/bags/cute_elephant_pop_it_fidget_toy/bag_06.png',
+            category: 'Bags',
+            name: 'Cute Elephant Pop It Fidget Toy',
+            gallery: [
+              { src: 'assets/bags/cute_elephant_pop_it_fidget_toy/bag_06.png', alt: 'Cute Elephant Pop It Fidget Toy front view' },
+              { src: 'assets/bags/cute_elephant_pop_it_fidget_toy/bag_07.png', alt: 'Cute Elephant Pop It Fidget Toy alternate view' }
+            ]
+          },
+          {
+            path: 'assets/bags/elegant_woven_straw_leather_handbag/elegant_woven_straw_leather_handbag.jpeg',
+            category: 'Bags',
+            name: 'Elegant Woven Straw Leather Handbag',
+            gallery: [
+              { src: 'assets/bags/elegant_woven_straw_leather_handbag/elegant_woven_straw_leather_handbag.jpeg', alt: 'Elegant Woven Straw & Leather Handbag main view' },
+              { src: 'assets/bags/elegant_woven_straw_leather_handbag/elegant_woven_straw_leather_handbag_inside_view.png', alt: 'Elegant Woven Straw & Leather Handbag front side view' },
+              { src: 'assets/bags/elegant_woven_straw_leather_handbag/elegant_woven_straw_leather_handbag.jpeg', alt: 'Elegant Woven Straw & Leather Handbag inside view' }
+            ]
+          },
+          {
+            path: 'assets/bags/floral_birds_printed_jute_tote_bag/floral_birds_printed_canvas_tote_bag.png',
+            category: 'Bags',
+            name: 'Floral Birds Printed Jute Tote Bag',
+            gallery: [
+              { src: 'assets/bags/floral_birds_printed_jute_tote_bag/floral_birds_printed_canvas_tote_bag.png', alt: 'Floral Birds Printed Jute Tote Bag main view' },
+              { src: 'assets/bags/floral_birds_printed_jute_tote_bag/colorful_elephant_printed_jute_tote_bag.png', alt: 'Floral Birds tote elephant print view' },
+              { src: 'assets/bags/floral_birds_printed_jute_tote_bag/floral_bicycle_print_canvas_tote_bag.png', alt: 'Floral Birds tote bicycle print view' },
+              { src: 'assets/bags/floral_birds_printed_jute_tote_bag/tropical_toucan_print_canvas_tote_bag.png', alt: 'Floral Birds tote toucan print view' },
+              { src: 'assets/bags/floral_birds_printed_jute_tote_bag/vintage_horse_print_canvas_tote_bag.png', alt: 'Floral Birds tote horse print view' },
+              { src: 'assets/bags/floral_birds_printed_jute_tote_bag/wild_leopard_printed_canvas_tote_bag.png', alt: 'Floral Birds tote leopard print view' }
+            ]
+          },
+          {
+            path: 'assets/bags/jute_bages/peacock_heritag_print_tote_bag.png',
+            category: 'Bags',
+            name: 'Jute Bags Collection',
+            gallery: [
+              { src: 'assets/bags/jute_bages/peacock_heritag_print_tote_bag.png', alt: 'Jute Bags Collection peacock heritage print tote bag' },
+              { src: 'assets/bags/jute_bages/black_stripe_artisan_tote_bag.png', alt: 'Jute Bags Collection black stripe artisan tote bag' },
+              { src: 'assets/bags/jute_bages/ethnic_green_tribal_tote_bag.png', alt: 'Jute Bags Collection ethnic green tribal tote bag' },
+              { src: 'assets/bags/jute_bages/floral_pattern_classic_tote_bag.png', alt: 'Jute Bags Collection floral pattern classic tote bag' },
+              { src: 'assets/bags/jute_bages/navy_pattern_classic_tote_bag.png', alt: 'Jute Bags Collection navy pattern classic tote bag' },
+              { src: 'assets/bags/jute_bages/royal_elephant_designer_tote_bag.png', alt: 'Jute Bags Collection royal elephant designer tote bag' },
+              { src: 'assets/bags/jute_bages/warli_art_orange_tote_bag.png', alt: 'Jute Bags Collection warli art orange tote bag' }
+            ]
+          },
+          {
+            path: 'assets/bags/luxury_glossy_red_tote_handbag/glossy_red_tote_bag_with_bow_accent.png',
+            category: 'Bags',
+            name: 'Luxury Glossy Red Tote Handbag',
+            gallery: [
+              { src: 'assets/bags/luxury_glossy_red_tote_handbag/glossy_red_tote_bag_with_bow_accent.png', alt: 'Luxury Glossy Red Tote Handbag red view' },
+              { src: 'assets/bags/luxury_glossy_red_tote_handbag/glossy_black_tote_bag_with_bow_accent.png', alt: 'Luxury Glossy Red Tote Handbag black view' },
+              { src: 'assets/bags/luxury_glossy_red_tote_handbag/glossy_hot_pink_tote_bag_with_bow_accent.png', alt: 'Luxury Glossy Red Tote Handbag hot pink view' },
+              { src: 'assets/bags/luxury_glossy_red_tote_handbag/glossy_navy_blue_tote_bag_with_bow_accent.png', alt: 'Luxury Glossy Red Tote Handbag navy blue view' },
+              { src: 'assets/bags/luxury_glossy_red_tote_handbag/glossy_pink_tote_bag_with_bow_accent.png', alt: 'Luxury Glossy Red Tote Handbag pink view' }
+            ]
+          },
+          {
+            path: 'assets/bags/sporty_blue_multi_compartment_backpack/sporty_blue_multi_compartment_backpack.jpeg',
+            category: 'Bags',
+            name: 'Sporty Blue Multi-Compartment Backpack',
+            gallery: [
+              { src: 'assets/bags/sporty_blue_multi_compartment_backpack/sporty_blue_multi_compartment_backpack.jpeg', alt: 'Sporty Blue Multi-Compartment Backpack main view' },
+              { src: 'assets/bags/sporty_blue_multi_compartment_backpack/silecon_adventure_graphic_backpack_teal.jpeg', alt: 'Sporty Blue Multi-Compartment Backpack alternate view' }
+            ]
+          },
+          {
+            path: 'assets/bags/stress_relief_silicone_bubble_toy/cute_bear_pop_it_fidget_toy_purple_strawberry_edition.png',
+            category: 'Bags',
+            name: 'Stress Relief Silicone Bubble Toy',
+            gallery: [
+              { src: 'assets/bags/stress_relief_silicone_bubble_toy/cute_bear_pop_it_fidget_toy_purple_strawberry_edition.png', alt: 'Stress Relief Silicone Bubble Toy rainbow view' },
+              { src: 'assets/bags/stress_relief_silicone_bubble_toy/cute_pink_bear_pop_it_fidget_toy_strawberry_edition.png', alt: 'Stress Relief Silicone Bubble Toy pink view' },
+              { src: 'assets/bags/stress_relief_silicone_bubble_toy/rainbow_bear_pop_it_fidget_toy_pink_multicolor_edition.png', alt: 'Stress Relief Silicone Bubble Toy purple view' }
+            ]
+          },
+          {
+            path: 'assets/bags/traditional_embroidered_ethnic_tote_bag/ethnic_embroidered_handbag_shree_krishna_design.jpeg',
+            category: 'Bags',
+            name: 'Traditional Embroidered Ethnic Tote Bag',
+            gallery: [
+              { src: 'assets/bags/traditional_embroidered_ethnic_tote_bag/ethnic_embroidered_handbag_shree_krishna_design.jpeg', alt: 'Ethnic Multicolor Embroidered Tote Bag (Cream Base)' },
+              { src: 'assets/bags/traditional_embroidered_ethnic_tote_bag/ethnic_multicolor_embroidered_tote_bag_cream_base.jpeg', alt: 'Ethnic Embroidered Handbag (Shree Krishna Design – Red Multicolor)' }
+            ]
+          }
+        ]);
+
+        bagsGrid.innerHTML = bagProducts.map((product, index) => {
+          const badge = index < 4 ? '<div class="product-badges"><span class="badge badge-new">New</span></div>' : '';
+          const price = 499 + (index * 20);
+          const detailGalleryAttr = product.gallery ? ` data-detail-gallery="${encodeURIComponent(JSON.stringify(product.gallery))}"` : '';
+          return `
+            <div class="product-card"${detailGalleryAttr}>
+              <div class="product-img-wrap">
+                <img src="${toSafeImageSrc(product.path)}" alt="${product.name}" />
+                ${badge}
+                <div class="product-overlay"><button class="overlay-btn">Quick View</button></div>
+              </div>
+              <div class="product-info">
+                <p class="product-category">${product.category}</p>
+                <h3 class="product-name">${product.name}</h3>
+                <div class="product-footer"><div class="product-price"><span class="price-current">₹${price}</span></div><button class="btn-cart">Add to Cart</button></div>
+              </div>
+            </div>`;
+        }).join('');
+        initializeProductCards(bagsGrid);
+        applyStockStatus(bagsGrid);
+      }
+
+      const electronicsGrid = document.getElementById('electronics-grid');
+      if (electronicsGrid) {
+        const electronicsProducts = `
+assets/electronics/20_pack_spiral_cable_protector_multi_color_usb_cable_saver_set/20_pack_spiral_cable_protectors_7_color_anti_fray_wire.jpg
+assets/electronics/20_pack_spiral_cable_protector_multi_color_usb_cable_saver_set/cable_protector_spiral_wraps_professional_anti_break_wire.jpg
+assets/electronics/20_pack_spiral_cable_protector_multi_color_usb_cable_saver_set/spiral_cable_protector_green_orange_grey_black.png
+assets/electronics/20_pack_spiral_cable_protector_multi_color_usb_cable_saver_set/spiral_cable_protector_grey_yellow_black_pink.png
+assets/electronics/20_pack_spiral_cable_protector_multi_color_usb_cable_saver_set/spiral_cable_protector_orange_grey_black_green.png
+assets/electronics/20_pack_spiral_cable_protector_multi_color_usb_cable_saver_set/spiral_cable_protector_yellow_orange_black_blue (1).png
+assets/electronics/20_pack_spiral_cable_protector_multi_color_usb_cable_saver_set/spiral_cable_protector_yellow_orange_black_blue (2).png
+assets/electronics/3_in_1_multi_charging_cable/3_in_1_fast_charging_cable_white_edition_usb_a_to_type_c.jpeg
+assets/electronics/3_in_1_multi_charging_cable/3_in_1_multi_charging_cable_black_color_usb_a_to_micro.png
+assets/electronics/3_in_1_multi_charging_cable/premium_3_in_1_fast_charging_cable_red_edition.png
+assets/electronics/3_in_1_multi_charging_cable/premium_braided_3_in_1_fast_charging_cable_mint_green_edition.jpeg
+assets/electronics/beautiful_heart_ring_watch/heart_dial_gold_ring_watch.png
+assets/electronics/beautiful_heart_ring_watch/heart_dial_gold_ring_watch_blue_edition.png
+assets/electronics/beautiful_heart_ring_watch/heart_dial_gold_ring_watch_green_edition.png
+assets/electronics/c1750_550_headphone/trd_wireless_over_ear_headphones_premium_black.png
+assets/electronics/c1750_550_headphone/trd_wireless_over_ear_headphones_premium_black_2.png
+assets/electronics/c1750_550_headphone/trd_wireless_over_ear_headphones_premium_black_3.jpg
+assets/electronics/elegant_heart_ring_watch/Luxury Heart Dial Ring Watch (Sapphire Green Edition).png
+assets/electronics/elegant_heart_ring_watch/luxury_heart_dial_ring_watch_sapphire_blue_edition.png
+assets/electronics/elegant_heart_ring_watch/luxury_heart_dial_ring_watch_sapphire_red_edition.png
+assets/electronics/elegant_rectangular_ring_watch/classic_square_dial_ring_watch_blush_pink_edition.png
+assets/electronics/elegant_rectangular_ring_watch/classic_square_dial_ring_watch_champagne_gold_edition.png
+assets/electronics/elegant_rectangular_ring_watch/classic_square_dial_ring_watch_royal_blue_edition.png
+assets/electronics/e_220_220/trd_elite_bluetooth_neckband_earphones.jpg
+assets/electronics/e_220_220/wireless_neckband_earphones_black_edition.jpeg
+assets/electronics/e_220_220/wireless_neckband_earphones_premium_green.jpeg
+assets/electronics/gold_color_analog_ring_watch_for_men/luxury_stainless_steel_watch_classic_white_dial.png
+assets/electronics/gold_color_analog_ring_watch_for_men/luxury_stainless_steel_watch_emerald_green_dial.png
+assets/electronics/gold_color_analog_ring_watch_for_men/luxury_stainless_steel_watch_royal_blue_dial.png
+assets/electronics/gold_ring_watch_for_men/luxury_gold_ring_watch.png
+assets/electronics/gold_ring_watch_for_men/luxury_gold_ring_watch_blue_dial_edition.png
+assets/electronics/gold_ring_watch_for_men/premium_gold_ring_watch_black_dial_edition.png
+assets/electronics/m_141_220/wireless_neckband_earphones_matte_black_1.png
+assets/electronics/m_141_220/wireless_neckband_earphones_matte_black_2.png
+assets/electronics/m_141_220/wireless_neckband_earphones_matte_black_3.jpg
+assets/electronics/m_150_480/wireless_neckband_earphones_graphite_black.jpeg
+assets/electronics/m_150_480/wireless_neckband_earphones_royal_blue_edition.jpeg
+assets/electronics/m_150_480/wireless_neckband_earphones_teal_blue_edition.png
+assets/electronics/m_15_250/wireless_neckband_earphones_classic_black.jpg
+assets/electronics/m_15_250/wireless_neckband_earphones_navy_blue_edition.jpg
+assets/electronics/m_15_250/wireless_neckband_earphones_olive_green_edition.jpg
+assets/electronics/p180_450_power_bank/trp_slim_power_bank_black_edition.png
+assets/electronics/p180_450_power_bank/trp_slim_power_bank_black_edition_front_view.png
+assets/electronics/p180_450_power_bank/trp_slim_power_bank_navy_blue_edition.png
+assets/electronics/p180_450_power_bank/trp_slim_power_bank_white_edition.png
+assets/electronics/p280_750_power_bank/ultralite_power_bank_black_edition.png
+assets/electronics/p280_750_power_bank/ultralite_power_bank_navy_blue_edition.png
+assets/electronics/p280_750_power_bank/ultralite_power_bank_white_edition.png
+assets/electronics/p280_750_power_bank/ultralite_power_bank_white_edition_everyday_reliability.png
+assets/electronics/pq_20_950_power_bank/ultralite_power_bank_dual_port_fast_charge_edition.jpeg
+assets/electronics/pq_20_950_power_bank/ultralite_power_bank_dual_port_fast_charge_edition_bottom.jpeg
+assets/electronics/p_220_580_power_bank/trp_fast_charge_power_bank_black_edition_bottom_view.jpg
+assets/electronics/p_220_580_power_bank/trp_fast_charge_power_bank_black_edition_top_view.jpg
+assets/electronics/p_230_950_power_bank/TRP Ultra Fast Power Bank (20000mAh, 22.5W) Side view.jpg
+assets/electronics/p_230_950_power_bank/trp_ultra_fast_power_bank_20000mah_225w_front.jpg
+assets/electronics/p_300_1250_power_bank/ultralite_30000mah_power_bank_black_edition.png
+assets/electronics/p_300_1250_power_bank/ultralite_30000mah_power_bank_black_edition_bottom.png
+assets/electronics/p_300_1250_power_bank/ultralite_30000mah_power_bank_white_edition.png
+assets/electronics/p_400_680_power_bank/multi_cable_power_bank_all_in_one_edition_1.jpeg
+assets/electronics/p_400_680_power_bank/multi_cable_power_bank_all_in_one_edition_2.png
+assets/electronics/rt_001_speaker_380/coad_portable_bluetooth_speaker_black_edition.png
+assets/electronics/rt_001_speaker_380/coad_portable_bluetooth_speaker_blue_edition.png
+assets/electronics/rt_001_speaker_380/coad_portable_bluetooth_speaker_green_edition.png
+assets/electronics/rt_001_speaker_380/coad_portable_bluetooth_speaker_purple_edition.png
+assets/electronics/rt_001_speaker_380/coad_portable_bluetooth_speaker_teal_edition.png
+assets/electronics/r_001_450_earbuds/cool_wireless_earbuds_black_edition.jpg
+assets/electronics/r_001_450_earbuds/cool_wireless_earbuds_white_edition.jpg
+assets/electronics/r_002_450_earbuds/cool_wireless_earbuds_black_edition_.jpg
+assets/electronics/r_002_450_earbuds/cool_wireless_earbuds_navy_blue_edition.jpg
+assets/electronics/stunning_heart_ring_watch/luxury_heart_dial_ring_watch_gold_edition_black_color.png
+assets/electronics/stunning_heart_ring_watch/luxury_heart_dial_ring_watch_gold_edition_green_color.png
+assets/electronics/stunning_heart_ring_watch/luxury_heart_dial_ring_watch_gold_edition_pink_color.png
+assets/electronics/stylish_mens_ring_watch/classic_dial_ring_watch_black_color.png
+assets/electronics/stylish_mens_ring_watch/classic_dial_ring_watch_blue_color.png
+assets/electronics/stylish_mens_ring_watch/classic_dial_ring_watch_white_color.png
+assets/electronics/type_c_to_35mm_audio_jack_adapter/type_c_to_35mm_audio_adapter_cable_black_color.jpg
+assets/electronics/type_c_to_35mm_audio_jack_adapter/type_c_to_35mm_audio_adapter_cable_premium_black_edition.jpg
+assets/electronics/type_c_to_35mm_audio_jack_adapter/type_c_to_35mm_audio_adapter_cable_premium_edition.png
+assets/electronics/type_c_to_35mm_audio_jack_adapter/type_c_to_35mm_audio_adapter_cable_premium_white_edition.jpg
+assets/electronics/type_c_to_35mm_audio_jack_adapter/type_c_to_35mm_audio_adapter_cable_white_color.jpg
+assets/electronics/type_c_to_35mm_audio_jack_adapter/type_c_to_35mm_audio_adapter_cable_white_edition.png
+assets/electronics/usb_30_to_type_c_otg_cable_adapter/usb_30_to_type_c_otg_cable_adapter_high_speed.jpg
+assets/electronics/usb_30_to_type_c_otg_cable_adapter/usb_30_to_type_c_otg_cable_adapter_red_color.jpg
+assets/electronics/wireless_neckband_earphones_e_100_220/wireless_neckband_earphones_black_edition.png
+assets/electronics/wireless_neckband_earphones_e_100_220/wireless_neckband_earphones_blue_edition.png
+assets/electronics/wireless_neckband_earphones_e_100_220/wireless_neckband_earphones_green_edition.png
+assets/electronics/wireless_over_ear_headphones/wireless_over_ear_headphones_black_edition_front_view.png
+assets/electronics/wireless_over_ear_headphones/wireless_over_ear_headphones_black_edition_inside_view.png
+assets/electronics/wireless_over_ear_headphones/wireless_over_ear_headphones_black_edition_side_view.jpg
+assets/electronics/wireless_over_ear_headphones_black_pro_edition/wireless_over_ear_headphones_black_pro_edition_back_view.png
+assets/electronics/wireless_over_ear_headphones_black_pro_edition/wireless_over_ear_headphones_black_pro_edition_front_view.png
+assets/electronics/wireless_over_ear_headphones_black_pro_edition/wireless_over_ear_headphones_black_pro_edition_side_view.jpg
+assets/electronics/xr_200_450_smart_watch/elegant_smartwatch_blush_pink_edition.png
+assets/electronics/xr_200_450_smart_watch/premium_smart_fitness_watch_navy_blue_edition.png
+assets/electronics/xr_200_450_smart_watch/smartwatch_with_animated_face_display_white_edition.png
+assets/electronics/xr_210_550_smart_watch/classic_analog_smartwatch_red_dial_edition.png
+assets/electronics/xr_210_550_smart_watch/helios_xr_210_smartwatch.png
+assets/electronics/xr_210_550_smart_watch/smartwatch_with_earth_dial_display_black_edition.png
+assets/electronics/xr_210_550_smart_watch/smartwatch_with_gradient_activity_dial_white_edition.png
+assets/electronics/xr_210_550_smart_watch/stylish_smartwatch_with_portrait_display_pink_edition.png
+assets/electronics/xr_600_650_smart_watch/advanced_smart_fitness_watch_beige_edition.jpg
+assets/electronics/xr_600_650_smart_watch/smartwatch_square_dial_black.jpg
+assets/electronics/xr_600_650_smart_watch/smartwatch_square_dial_black_wearable_smartwatch.jpg
+assets/electronics/x_70_850_smart_watch/smart_digital_watch_black_edition.jpg
+assets/electronics/x_70_850_smart_watch/smart_fitness_watch_black_edition.jpg
+assets/electronics/x_70_850_smart_watch/smart_fitness_watch_silver_edition.jpg
+        `.trim().split('\n').map((path) => {
+          const rawPath = path.trim().replace(/\\/g, '/').replace(/^\.?\//, '');
+          const segments = rawPath.split('/').filter(Boolean);
+          const isAssetPath = segments[0]?.toLowerCase() === 'assets';
+          const folderIndex = isAssetPath ? 2 : 1;
+          const nameIndex = isAssetPath ? 3 : 2;
+          const name = segments[nameIndex].replace(/\.[^.]+$/, '').trim();
+          const folder = slugifyAssetSegment(segments[folderIndex]);
+          return {
+            path: normalizeLegacyAssetPath(rawPath),
+            folder,
+            category: 'Electronics',
+            name
+          };
+        });
+
+        const groupedElectronicsProducts = [];
+        const cableGallery = [];
+        const spiralCableGallery = [];
+        const beautifulHeartGallery = [];
+        const c1750HeadphoneGallery = [];
+        const e220Gallery = [];
+        const elegantHeartGallery = [];
+        const elegantRectangularGallery = [];
+        const goldAnalogRingGallery = [];
+        const goldRingWatchGallery = [];
+        const fruitScentGallery = [];
+        const multiColorFruitGallery = [];
+        const starShapedGallery = [];
+        const siliconeBodyWashGallery = [];
+        const siliconePetBrushGallery = [];
+        const m15Gallery = [];
+        const m141Gallery = [];
+        const m150Gallery = [];
+        const p180Gallery = [];
+        const p220Gallery = [];
+        const p230Gallery = [];
+        const p280Gallery = [];
+        const p300Gallery = [];
+        const p400Gallery = [];
+        const pq20Gallery = [];
+        const r001Gallery = [];
+        const r002Gallery = [];
+        const rt001Gallery = [];
+        const stunningHeartGallery = [];
+        const stylishMensGallery = [];
+        const typeCAudioGallery = [];
+        const usbOtgGallery = [];
+        const e100Gallery = [];
+        const overEarGallery = [];
+        const overEarProGallery = [];
+        const x70Gallery = [];
+        const xr200Gallery = [];
+        const xr210Gallery = [];
+        const xr600Gallery = [];
+
+        electronicsProducts.forEach((product) => {
+          if (product.folder === '20_pack_spiral_cable_protector_multi_color_usb_cable_saver_set') {
+            spiralCableGallery.push({ src: product.path, alt: product.name });
+            return;
+          }
+          if (product.folder === 'beautiful_heart_ring_watch') {
+            beautifulHeartGallery.push({ src: product.path, alt: product.name });
+            return;
+          }
+          if (product.folder === 'c1750_550_headphone') {
+            c1750HeadphoneGallery.push({ src: product.path, alt: product.name });
+            return;
+          }
+          if (product.folder === 'e_220_220') {
+            e220Gallery.push({ src: product.path, alt: product.name });
+            return;
+          }
+          if (product.folder === 'elegant_heart_ring_watch') {
+            elegantHeartGallery.push({ src: product.path, alt: product.name });
+            return;
+          }
+          if (product.folder === 'elegant_rectangular_ring_watch') {
+            elegantRectangularGallery.push({ src: product.path, alt: product.name });
+            return;
+          }
+          if (product.folder === 'gold_color_analog_ring_watch_for_men') {
+            goldAnalogRingGallery.push({ src: product.path, alt: product.name });
+            return;
+          }
+          if (product.folder === 'gold_ring_watch_for_men') {
+            goldRingWatchGallery.push({ src: product.path, alt: product.name });
+            return;
+          }
+          if (product.folder === 'fruit_scent_paper_soap_travel_hand_wash_sheets') {
+            fruitScentGallery.push({ src: product.path, alt: product.name });
+            return;
+          }
+          if (product.folder === 'multi_color_fruit_flavored_paper_soap') {
+            multiColorFruitGallery.push({ src: product.path, alt: product.name });
+            return;
+          }
+          if (product.folder === 'multi_color_star_shaped_fruit_flavored_paper_soap') {
+            starShapedGallery.push({ src: product.path, alt: product.name });
+            return;
+          }
+          if (product.folder === 'silicone_body_wash_scrubber_belt') {
+            siliconeBodyWashGallery.push({ src: product.path, alt: product.name });
+            return;
+          }
+          if (product.folder === 'silicone_pet_bath_grooming_brush_3_in_1_shampoo_dispenser') {
+            siliconePetBrushGallery.push({ src: product.path, alt: product.name });
+            return;
+          }
+          if (product.folder === 'm_15_250') {
+            m15Gallery.push({ src: product.path, alt: product.name });
+            return;
+          }
+          if (product.folder === 'm_141_220') {
+            m141Gallery.push({ src: product.path, alt: product.name });
+            return;
+          }
+          if (product.folder === 'm_150_480') {
+            m150Gallery.push({ src: product.path, alt: product.name });
+            return;
+          }
+          if (product.folder === 'p180_450_power_bank') {
+            p180Gallery.push({ src: product.path, alt: product.name });
+            return;
+          }
+          if (product.folder === 'p_220_580_power_bank') {
+            p220Gallery.push({ src: product.path, alt: product.name });
+            return;
+          }
+          if (product.folder === 'p_230_950_power_bank') {
+            p230Gallery.push({ src: product.path, alt: product.name });
+            return;
+          }
+          if (product.folder === 'p280_750_power_bank') {
+            p280Gallery.push({ src: product.path, alt: product.name });
+            return;
+          }
+          if (product.folder === 'p_300_1250_power_bank') {
+            p300Gallery.push({ src: product.path, alt: product.name });
+            return;
+          }
+          if (product.folder === 'p_400_680_power_bank') {
+            p400Gallery.push({ src: product.path, alt: product.name });
+            return;
+          }
+          if (product.folder === 'pq_20_950_power_bank') {
+            pq20Gallery.push({ src: product.path, alt: product.name });
+            return;
+          }
+          if (product.folder === 'r_001_450_earbuds') {
+            r001Gallery.push({ src: product.path, alt: product.name });
+            return;
+          }
+          if (product.folder === 'r_002_450_earbuds') {
+            r002Gallery.push({ src: product.path, alt: product.name });
+            return;
+          }
+          if (product.folder === 'rt_001_speaker_380') {
+            rt001Gallery.push({ src: product.path, alt: product.name });
+            return;
+          }
+          if (product.folder === 'stunning_heart_ring_watch') {
+            stunningHeartGallery.push({ src: product.path, alt: product.name });
+            return;
+          }
+          if (product.folder === 'stylish_mens_ring_watch') {
+            stylishMensGallery.push({ src: product.path, alt: product.name });
+            return;
+          }
+          if (product.folder === 'type_c_to_35mm_audio_jack_adapter') {
+            typeCAudioGallery.push({ src: product.path, alt: product.name });
+            return;
+          }
+          if (product.folder === 'usb_30_to_type_c_otg_cable_adapter') {
+            usbOtgGallery.push({ src: product.path, alt: product.name });
+            return;
+          }
+          if (product.folder === 'wireless_neckband_earphones_e_100_220') {
+            e100Gallery.push({ src: product.path, alt: product.name });
+            return;
+          }
+          if (product.folder === 'wireless_over_ear_headphones') {
+            overEarGallery.push({ src: product.path, alt: product.name });
+            return;
+          }
+          if (product.folder === 'wireless_over_ear_headphones_black_pro_edition') {
+            overEarProGallery.push({ src: product.path, alt: product.name });
+            return;
+          }
+          if (product.folder === 'x_70_850_smart_watch') {
+            x70Gallery.push({ src: product.path, alt: product.name });
+            return;
+          }
+          if (product.folder === 'xr_200_450_smart_watch') {
+            xr200Gallery.push({ src: product.path, alt: product.name });
+            return;
+          }
+          if (product.folder === 'xr_210_550_smart_watch') {
+            xr210Gallery.push({ src: product.path, alt: product.name });
+            return;
+          }
+          if (product.folder === 'xr_600_650_smart_watch') {
+            xr600Gallery.push({ src: product.path, alt: product.name });
+            return;
+          }
+          if (product.folder === '3_in_1_multi_charging_cable') {
+            cableGallery.push({ src: product.path, alt: product.name });
+            return;
+          }
+          groupedElectronicsProducts.push(product);
+        });
+
+        if (spiralCableGallery.length) {
+          groupedElectronicsProducts.unshift({
+            path: spiralCableGallery[0].src,
+            category: 'Electronics',
+            name: '20 Pack Spiral Cable Protector – Multi Color USB Cable Saver Set',
+            gallery: spiralCableGallery
+          });
+        }
+
+        if (cableGallery.length) {
+          groupedElectronicsProducts.splice(8, 0, {
+            path: cableGallery[0].src,
+            category: 'Electronics',
+            name: '3-in-1 Multi Charging Cable',
+            gallery: cableGallery
+          });
+        }
+
+        if (beautifulHeartGallery.length) {
+          groupedElectronicsProducts.splice(9, 0, {
+            path: beautifulHeartGallery[0].src,
+            category: 'Electronics',
+            name: 'Beautiful Heart Ring Watch',
+            gallery: beautifulHeartGallery
+          });
+        }
+
+        if (c1750HeadphoneGallery.length) {
+          groupedElectronicsProducts.splice(10, 0, {
+            path: c1750HeadphoneGallery[0].src,
+            category: 'Electronics',
+            name: 'Model-C1750 TRD Wireless Over-Ear Headphones – Premium Black Edition (Back side view)',
+            gallery: c1750HeadphoneGallery
+          });
+        }
+
+        if (e220Gallery.length) {
+          groupedElectronicsProducts.splice(11, 0, {
+            path: e220Gallery[0].src,
+            category: 'Electronics',
+            name: 'TRD Elite Bluetooth Neckband Earphones – Model E-220',
+            gallery: e220Gallery
+          });
+        }
+
+        if (elegantHeartGallery.length) {
+          groupedElectronicsProducts.splice(12, 0, {
+            path: elegantHeartGallery[0].src,
+            category: 'Electronics',
+            name: 'Elegant Heart Ring Watch',
+            gallery: elegantHeartGallery
+          });
+        }
+
+        if (elegantRectangularGallery.length) {
+          groupedElectronicsProducts.splice(13, 0, {
+            path: elegantRectangularGallery[0].src,
+            category: 'Electronics',
+            name: 'Elegant Rectangular Ring Watch',
+            gallery: elegantRectangularGallery
+          });
+        }
+
+        if (goldAnalogRingGallery.length) {
+          groupedElectronicsProducts.splice(14, 0, {
+            path: goldAnalogRingGallery[0].src,
+            category: 'Electronics',
+            name: 'Gold color Analog ring watch for men',
+            gallery: goldAnalogRingGallery
+          });
+        }
+
+        if (goldRingWatchGallery.length) {
+          groupedElectronicsProducts.splice(15, 0, {
+            path: goldRingWatchGallery[0].src,
+            category: 'Electronics',
+            name: 'Gold Ring Watch for Men',
+            gallery: goldRingWatchGallery
+          });
+        }
+
+        if (fruitScentGallery.length) {
+          groupedElectronicsProducts.push({
+            path: fruitScentGallery[0].src,
+            category: 'Electronics',
+            name: 'Fruit Scent Paper Soap – Travel Hand Wash Sheets',
+            gallery: fruitScentGallery
+          });
+        }
+
+        if (multiColorFruitGallery.length) {
+          groupedElectronicsProducts.push({
+            path: multiColorFruitGallery[0].src,
+            category: 'Electronics',
+            name: 'Multi color Fruit Flavored Paper Soap',
+            gallery: multiColorFruitGallery
+          });
+        }
+
+        if (starShapedGallery.length) {
+          groupedElectronicsProducts.push({
+            path: starShapedGallery[0].src,
+            category: 'Electronics',
+            name: 'Multi color Star-Shaped Fruit Flavored Paper Soap',
+            gallery: starShapedGallery
+          });
+        }
+
+        if (siliconeBodyWashGallery.length) {
+          groupedElectronicsProducts.push({
+            path: siliconeBodyWashGallery[0].src,
+            category: 'Electronics',
+            name: 'Silicone Body Wash Scrubber Belt',
+            gallery: siliconeBodyWashGallery
+          });
+        }
+
+        if (siliconePetBrushGallery.length) {
+          groupedElectronicsProducts.push({
+            path: siliconePetBrushGallery[0].src,
+            category: 'Electronics',
+            name: 'Silicone Pet Bath & Grooming Brush (3-in-1 Shampoo Dispenser)',
+            gallery: siliconePetBrushGallery
+          });
+        }
+
+        if (m15Gallery.length) {
+          groupedElectronicsProducts.splice(16, 0, {
+            path: m15Gallery[0].src,
+            category: 'Electronics',
+            name: 'Model-M-15 Wireless Neckband Earphones (Classic Black Edition)',
+            gallery: m15Gallery
+          });
+        }
+
+        if (m141Gallery.length) {
+          groupedElectronicsProducts.splice(17, 0, {
+            path: m141Gallery[0].src,
+            category: 'Electronics',
+            name: 'Model-M-141 Wireless Neckband Earphones (Matte Black Edition Back side view)',
+            gallery: m141Gallery
+          });
+        }
+
+        if (m150Gallery.length) {
+          groupedElectronicsProducts.splice(18, 0, {
+            path: m150Gallery[0].src,
+            category: 'Electronics',
+            name: 'Model-M-150Wireless Neckband Earphones (Graphite Black Edition)',
+            gallery: m150Gallery
+          });
+        }
+
+        if (p180Gallery.length) {
+          groupedElectronicsProducts.splice(19, 0, {
+            path: p180Gallery[0].src,
+            category: 'Electronics',
+            name: 'Model-P180 TRP Slim Power Bank (Black Edition)',
+            gallery: p180Gallery
+          });
+        }
+
+        if (p220Gallery.length) {
+          groupedElectronicsProducts.splice(20, 0, {
+            path: p220Gallery[0].src,
+            category: 'Electronics',
+            name: 'Model-P220 TRP Fast Charge Power Bank (Black Edition) Top view',
+            gallery: p220Gallery
+          });
+        }
+
+        if (p230Gallery.length) {
+          groupedElectronicsProducts.splice(21, 0, {
+            path: p230Gallery[0].src,
+            category: 'Electronics',
+            name: 'Model-P-230 TRP Ultra Fast Power Bank (20000mAh, 22.5W) Front view',
+            gallery: p230Gallery
+          });
+        }
+
+        if (p280Gallery.length) {
+          groupedElectronicsProducts.splice(22, 0, {
+            path: p280Gallery[0].src,
+            category: 'Electronics',
+            name: 'Model-P280 UltraLite Power Bank (Black Edition)',
+            gallery: p280Gallery
+          });
+        }
+
+        if (p300Gallery.length) {
+          groupedElectronicsProducts.splice(23, 0, {
+            path: p300Gallery[0].src,
+            category: 'Electronics',
+            name: 'Model-P-300 UltraLite 30000mAh Power Bank (Black Edition) ',
+            gallery: p300Gallery
+          });
+        }
+
+        if (p400Gallery.length) {
+          groupedElectronicsProducts.splice(24, 0, {
+            path: p400Gallery[0].src,
+            category: 'Electronics',
+            name: 'Model-P-400 Multi-Cable Power Bank (All-in-One Edition)',
+            gallery: p400Gallery
+          });
+        }
+
+        if (pq20Gallery.length) {
+          groupedElectronicsProducts.splice(25, 0, {
+            path: pq20Gallery[0].src,
+            category: 'Electronics',
+            name: 'Pq-20 UltraLite Power Bank (Dual-Port Fast Charge Edition)',
+            gallery: pq20Gallery
+          });
+        }
+
+        if (r001Gallery.length) {
+          groupedElectronicsProducts.splice(26, 0, {
+            path: r001Gallery[0].src,
+            category: 'Electronics',
+            name: 'Model-R-001 COOL Wireless Earbuds (Black Edition)',
+            gallery: r001Gallery
+          });
+        }
+
+        if (r002Gallery.length) {
+          groupedElectronicsProducts.splice(27, 0, {
+            path: r002Gallery[0].src,
+            category: 'Electronics',
+            name: 'Model-R-002 COOL Wireless Earbuds (Black Edition)',
+            gallery: r002Gallery
+          });
+        }
+
+        if (rt001Gallery.length) {
+          groupedElectronicsProducts.splice(28, 0, {
+            path: rt001Gallery[0].src,
+            category: 'Electronics',
+            name: 'Model-Rt-001 COAD Portable Bluetooth Speaker (Black Edition)',
+            gallery: rt001Gallery
+          });
+        }
+
+        if (stunningHeartGallery.length) {
+          groupedElectronicsProducts.splice(29, 0, {
+            path: stunningHeartGallery[0].src,
+            category: 'Electronics',
+            name: 'Stunning Heart Ring Watch',
+            gallery: stunningHeartGallery
+          });
+        }
+
+        if (stylishMensGallery.length) {
+          groupedElectronicsProducts.splice(30, 0, {
+            path: stylishMensGallery[0].src,
+            category: 'Electronics',
+            name: 'Stylish Men’s Ring Watch',
+            gallery: stylishMensGallery
+          });
+        }
+
+        if (typeCAudioGallery.length) {
+          groupedElectronicsProducts.splice(31, 0, {
+            path: typeCAudioGallery[0].src,
+            category: 'Electronics',
+            name: 'Type-C to 3.5mm Audio Jack Adapter',
+            gallery: typeCAudioGallery
+          });
+        }
+
+        if (usbOtgGallery.length) {
+          groupedElectronicsProducts.splice(32, 0, {
+            path: usbOtgGallery[0].src,
+            category: 'Electronics',
+            name: 'USB 3.0 to Type-C OTG Cable Adapter',
+            gallery: usbOtgGallery
+          });
+        }
+
+        if (e100Gallery.length) {
+          groupedElectronicsProducts.splice(33, 0, {
+            path: e100Gallery[0].src,
+            category: 'Electronics',
+            name: 'E-100 Wireless Neckband Earphones (Black Edition)',
+            gallery: e100Gallery
+          });
+        }
+
+        if (overEarGallery.length) {
+          groupedElectronicsProducts.splice(34, 0, {
+            path: overEarGallery[0].src,
+            category: 'Electronics',
+            name: 'E-200 Wireless Over-Ear Headphones (Black Edition)',
+            gallery: overEarGallery
+          });
+        }
+
+        if (overEarProGallery.length) {
+          groupedElectronicsProducts.splice(35, 0, {
+            path: overEarProGallery[0].src,
+            category: 'Electronics',
+            name: 'E-210 Wireless Over-Ear Headphones (Black Pro Edition)',
+            gallery: overEarProGallery
+          });
+        }
+
+        if (x70Gallery.length) {
+          groupedElectronicsProducts.splice(36, 0, {
+            path: x70Gallery[0].src,
+            category: 'Electronics',
+            name: 'X-70 Smart Fitness Watch (Black Edition)',
+            gallery: x70Gallery
+          });
+        }
+
+        if (xr200Gallery.length) {
+          groupedElectronicsProducts.splice(37, 0, {
+            path: xr200Gallery[0].src,
+            category: 'Electronics',
+            name: 'Xr-200 Smartwatch with Animated Face Display (White Edition)',
+            gallery: xr200Gallery
+          });
+        }
+
+        if (xr210Gallery.length) {
+          groupedElectronicsProducts.splice(38, 0, {
+            path: xr210Gallery[0].src,
+            category: 'Electronics',
+            name: 'Xr-210 HELIOS XR-210 Smartwatch',
+            gallery: xr210Gallery
+          });
+        }
+
+        if (xr600Gallery.length) {
+          groupedElectronicsProducts.splice(39, 0, {
+            path: xr600Gallery[0].src,
+            category: 'Electronics',
+            name: 'Xr-600 Smartwatch (Square Dial) – Black',
+            gallery: xr600Gallery
+          });
+        }
+
+        const normalizedElectronicsProducts = normalizeProductCollection(groupedElectronicsProducts);
+
+        electronicsGrid.innerHTML = normalizedElectronicsProducts.map((product, index) => {
+          const badge = index < 6 ? '<div class="product-badges"><span class="badge badge-new">New</span></div>' : '';
+          const price = 299 + (index * 15);
+          const detailGalleryAttr = product.gallery ? ` data-detail-gallery="${encodeURIComponent(JSON.stringify(product.gallery))}"` : '';
+          return `
+            <div class="product-card"${detailGalleryAttr}>
+              <div class="product-img-wrap">
+                <img src="${toSafeImageSrc(product.path)}" alt="${product.name}" />
+                ${badge}
+                <div class="product-overlay"><button class="overlay-btn">Quick View</button></div>
+              </div>
+              <div class="product-info">
+                <p class="product-category">${product.category}</p>
+                <h3 class="product-name">${product.name}</h3>
+                <div class="product-footer"><div class="product-price"><span class="price-current">₹${price}</span></div><button class="btn-cart">Add to Cart</button></div>
+              </div>
+            </div>`;
+        }).join('');
+        initializeProductCards(electronicsGrid);
+        applyStockStatus(electronicsGrid);
+      }
+
+      const personalCareGrid = document.getElementById('personal-care-grid');
+      if (personalCareGrid) {
+        const personalCareProducts = normalizeProductCollection([
+          {
+            path: 'assets/personal_care/silicone_body_wash_scrubber_belt/silicone_body_scrubber_belt_multi_color_pack.png',
+            name: 'Silicone Body Wash Scrubber Belt',
+            gallery: [
+              { src: 'assets/personal_care/silicone_body_wash_scrubber_belt/silicone_body_scrubber_belt_multi_color_pack.png', alt: 'Silicone Body Scrubber Belt Multi-Color Pack' },
+              { src: 'assets/personal_care/silicone_body_wash_scrubber_belt/silicone_body _scrubber_belt_dual_handle.png', alt: 'Silicone Body Scrubber Belt Dual Handle' },
+              { src: 'assets/personal_care/silicone_body_wash_scrubber_belt/silica_gel_body_wash_bath_brush_premium_edition.png', alt: 'Silica Gel Body Wash Bath Brush Premium Edition' },
+              { src: 'assets/personal_care/silicone_body_wash_scrubber_belt/silica_gel_body_wash_bath_brush_purple_edition.png', alt: 'Silica Gel Body Wash Bath Brush Purple Edition' },
+              { src: 'assets/personal_care/silicone_body_wash_scrubber_belt/silica_gel_bath_brush_back_scrubber_belt.png', alt: 'Silica Gel Bath Brush Back Scrubber Belt' }
+            ]
+          },
+          {
+            path: 'assets/personal_care/multi_color_fruit_flavored_paper_soap/blueberry_travel_paper_soap.png',
+            name: 'Multi color Fruit Flavored Paper Soap',
+            gallery: [
+              { src: 'assets/personal_care/multi_color_fruit_flavored_paper_soap/blueberry_travel_paper_soap.png', alt: 'Blueberry Travel Paper Soap' },
+              { src: 'assets/personal_care/multi_color_fruit_flavored_paper_soap/cherry_fruit_queen_portable_paper_soap.png', alt: 'Cherry Fruit Queen Portable Paper Soap' },
+              { src: 'assets/personal_care/multi_color_fruit_flavored_paper_soap/group_shot_all_6_flavors_together.png', alt: 'Group Shot (All 6 Flavors Together)' },
+              { src: 'assets/personal_care/multi_color_fruit_flavored_paper_soap/pear_travel_paper_soap.png', alt: 'Pear!!! Travel Paper Soap' },
+              { src: 'assets/personal_care/multi_color_fruit_flavored_paper_soap/pineapple_hi_acid_portable_paper_soap.png', alt: 'Pineapple Hi Acid Portable Paper Soap' },
+              { src: 'assets/personal_care/multi_color_fruit_flavored_paper_soap/strawberry_king_travel_paper_soap.png', alt: 'Strawberry King!!! Travel Paper Soap' }
+            ]
+          },
+          {
+            path: 'assets/personal_care/multi_color_star_shaped_fruit_flavored_paper_soap/watermelon_candy_jar_happy_edition.png',
+            name: 'Watermelon Candy Jar (Happy Edition)',
+            gallery: [
+              { src: 'assets/personal_care/multi_color_star_shaped_fruit_flavored_paper_soap/watermelon_candy_jar_happy_edition.png', alt: 'Watermelon Candy Jar' },
+              { src: 'assets/personal_care/multi_color_star_shaped_fruit_flavored_paper_soap/apple_candy_jar_sweet_edition.png', alt: 'Apple Candy Jar' },
+              { src: 'assets/personal_care/multi_color_star_shaped_fruit_flavored_paper_soap/lemon_fresh_candy_jar_joy_edition.png', alt: 'Lemon Fresh Candy Jar' },
+              { src: 'assets/personal_care/multi_color_star_shaped_fruit_flavored_paper_soap/pear_candy_jar_nice_edition.png', alt: 'Pear Candy Jar' },
+              { src: 'assets/personal_care/multi_color_star_shaped_fruit_flavored_paper_soap/fruit_candy_jar_combo_pack_4_in_1_edition.png', alt: 'Fruit Candy Jar Combo Pack' }
+            ]
+          },
+          {
+            path: 'assets/personal_care/fruit_scent_paper_soap_travel_hand_wash_sheets/sweet_together_watermelon_so_sweet_paper_soap_test_tube.png',
+            name: 'Watermelon So Sweet Paper Soap',
+            gallery: [
+              { src: 'assets/personal_care/fruit_scent_paper_soap_travel_hand_wash_sheets/sweet_together_watermelon_so_sweet_paper_soap_test_tube.png', alt: 'Watermelon So Sweet Paper Soap' },
+              { src: 'assets/personal_care/fruit_scent_paper_soap_travel_hand_wash_sheets/sweet_together_blueberry_protect_eyes_paper_soap.png', alt: 'Blueberry Protect Eyes Paper Soap' },
+              { src: 'assets/personal_care/fruit_scent_paper_soap_travel_hand_wash_sheets/sweet_together_pear_lazy_paper_soap.png', alt: 'Pear!!! Lazy Paper Soap' },
+              { src: 'assets/personal_care/fruit_scent_paper_soap_travel_hand_wash_sheets/sweet_together_sweet_apple_paper_soap_star_shaped _bottle.png', alt: 'Sweet Apple Paper Soap' },
+              { src: 'assets/personal_care/fruit_scent_paper_soap_travel_hand_wash_sheets/sweet_together_fruit_candy_gift_set.png', alt: 'Sweet Together Fruit Candy Gift Set' }
+            ]
+          },
+          {
+            path: 'assets/personal_care/silicone_pet_bath_grooming_brush_3_in_1_shampoo_dispenser/silicone_body_scrubber_brush_Handhel_dispenser_type.png',
+            name: 'Silicone Pet Bath and Grooming Brush (3-in-1 Shampoo Dispenser)',
+            gallery: [
+              { src: 'assets/personal_care/silicone_pet_bath_grooming_brush_3_in_1_shampoo_dispenser/silicone_body_scrubber_brush_Handhel_dispenser_type.png', alt: 'Silicone Body Scrubber Brush Handheld Dispenser' },
+              { src: 'assets/personal_care/silicone_pet_bath_grooming_brush_3_in_1_shampoo_dispenser/silicone_body_scrubber_brush_with_soap_dispenser_3_in_1_combo_pack.png', alt: 'Silicone Body Scrubber Brush 3-in-1 Combo Pack' },
+              { src: 'assets/personal_care/silicone_pet_bath_grooming_brush_3_in_1_shampoo_dispenser/silicone_body_scrubber_brush_with_soap_dispenser_yellow_edition.jpg', alt: 'Silicone Body Scrubber Brush Yellow Edition' },
+              { src: 'assets/personal_care/silicone_pet_bath_grooming_brush_3_in_1_shampoo_dispenser/silicone_body_scrubber_brush_with_soap_dispenser_blue_edition.jpg', alt: 'Silicone Body Scrubber Brush Blue Edition' }
+            ]
+          }
+        ]);
+
+        personalCareGrid.innerHTML = personalCareProducts.map((product, index) => {
+          const badge = index < 3 ? '<div class="product-badges"><span class="badge badge-new">New</span></div>' : '';
+          const price = 199 + (index * 20);
+          const detailGalleryAttr = product.gallery ? ` data-detail-gallery="${encodeURIComponent(JSON.stringify(product.gallery))}"` : '';
+          return `
+            <div class="product-card"${detailGalleryAttr}>
+              <div class="product-img-wrap">
+                <img src="${toSafeImageSrc(product.path)}" alt="${product.name}" />
+                ${badge}
+                <div class="product-overlay"><button class="overlay-btn">Quick View</button></div>
+              </div>
+              <div class="product-info">
+                <p class="product-category">Personal Care</p>
+                <h3 class="product-name">${product.name}</h3>
+                <div class="product-footer"><div class="product-price"><span class="price-current">₹${price}</span></div><button class="btn-cart">Add to Cart</button></div>
+              </div>
+            </div>`;
+        }).join('');
+        initializeProductCards(personalCareGrid);
+        applyStockStatus(personalCareGrid);
+      }
+
+      const plasticGrid = document.getElementById('plastic-grid');
+      if (plasticGrid) {
+        const plasticNames = [
+          'Large Value Pack 10 Rolls', 'Large Value Pack 3 Rolls', 'Large Value Pack 6 Rolls',
+          'Medium Value Pack 10 Rolls'
+        ];
+
+        const largeValuePack10Gallery = normalizeGalleryEntries([
+          { src: 'assets/plastic/heavy_duty_garbage_bags_value_pack_10_rolls/heavy_duty_garbage_bags_value_pack_10_rolls.jpeg', alt: 'Heavy-Duty Garbage Bags Value Pack 10 Rolls' },
+          { src: 'assets/plastic/heavy_duty_garbage_bags_value_pack_10_rolls/heavy_duty_garbage_bags_value_pack_3_rolls.jpeg', alt: 'Heavy-Duty Garbage Bags Value Pack 3 Rolls' },
+          { src: 'assets/plastic/heavy_duty_garbage_bags_value_pack_10_rolls/heavy_duty_garbage_bags_value_pack_6_rolls.jpeg', alt: 'Heavy-Duty Garbage Bags Value Pack 6 Rolls' },
+          { src: 'assets/plastic/heavy_duty_garbage_bags_value_pack_10_rolls/medium_garbage_bags_value_pack_10_rolls.jpeg', alt: 'Medium Garbage Bags Value Pack 10 Rolls' },
+          { src: 'assets/plastic/heavy_duty_garbage_bags_value_pack_10_rolls/medium_garbage_bags_value_pack_3_rolls.jpeg', alt: 'Medium Garbage Bags Value Pack 3 Rolls' },
+          { src: 'assets/plastic/heavy_duty_garbage_bags_value_pack_10_rolls/medium_garbage_bags_value_pack_6_rolls.jpeg', alt: 'Medium Garbage Bags Value Pack 6 Rolls' },
+          { src: 'assets/plastic/heavy_duty_garbage_bags_value_pack_10_rolls/small_garbage_bags_value_pack_10_rolls.jpeg', alt: 'Small Garbage Bags Value Pack 10 Rolls' },
+          { src: 'assets/plastic/heavy_duty_garbage_bags_value_pack_10_rolls/small_garbage_bags_value_pack_3_rolls.jpeg', alt: 'Small Garbage Bags Value Pack 3 Rolls' },
+          { src: 'assets/plastic/heavy_duty_garbage_bags_value_pack_10_rolls/small_garbage_bags_value_pack_6_rolls.jpeg', alt: 'Small Garbage Bags Value Pack 6 Rolls' }
+        ]);
+
+        plasticGrid.innerHTML = plasticNames.map((name, index) => {
+          const fileNumber = String(index + 1).padStart(2, '0');
+          const badge = index < 3 ? '<div class="product-badges"><span class="badge badge-new">New</span></div>' : '';
+          const price = 149 + (index * 25);
+          let imgSrc = normalizeLegacyAssetPath(`plastic/plastic-${fileNumber}.jpeg`);
+          let detailGalleryAttr = '';
+          if (name === 'Large Value Pack 10 Rolls') {
+            imgSrc = 'assets/plastic/heavy_duty_garbage_bags_value_pack_10_rolls/heavy_duty_garbage_bags_value_pack_10_rolls.jpeg';
+            detailGalleryAttr = ` data-detail-gallery="${encodeURIComponent(JSON.stringify(largeValuePack10Gallery))}"`;
+          }
+          if (name === 'Medium Value Pack 10 Rolls') {
+            imgSrc = 'assets/plastic/unicorn_kids_water_bottle_set_3_piece_combo/unicorn_kids_water_bottle_set_3_in_1_combo.jpeg';
+            const mediumValuePack10Gallery = normalizeGalleryEntries([
+              { src: 'assets/plastic/unicorn_kids_water_bottle_set_3_piece_combo/unicorn_kids_water_bottle_set_3_in_1_combo.jpeg', alt: 'Unicorn Kids Water Bottle Set (3-in-1 Combo)' },
+              { src: 'assets/plastic/unicorn_kids_water_bottle_set_3_piece_combo/unicorn_kids_water_bottle_set_3_in_1_combo_blue_edition.jpeg', alt: 'Unicorn Kids Water Bottle Set (3-in-1 Combo – Blue Edition)' },
+              { src: 'assets/plastic/unicorn_kids_water_bottle_set_3_piece_combo/unicorn_kids_water_bottle_set_3_in_1_combo_pink_edition.jpeg', alt: 'Unicorn Kids Water Bottle Set (3-in-1 Combo – Pink Edition)' }
+            ]);
+            detailGalleryAttr = ` data-detail-gallery="${encodeURIComponent(JSON.stringify(mediumValuePack10Gallery))}"`;
+          }
+          if (name === 'Large Value Pack 6 Rolls') {
+            imgSrc = 'assets/plastic/tissue_paper_pack_soft_strong_pack_of_10/premium_tissue_paper_pack_pack_of_10.jpg';
+            const largeValuePack6Gallery = normalizeGalleryEntries([
+              { src: 'assets/plastic/tissue_paper_pack_soft_strong_pack_of_10/premium_tissue_paper_pack_pack_of_10.jpg', alt: 'Premium Tissue Paper Pack (Pack of 10)' },
+              { src: 'assets/plastic/tissue_paper_pack_soft_strong_pack_of_10/ramsan_paper_napkins_premium_quality.jpg', alt: 'Ramsan Paper Napkins (Premium Quality)' },
+              { src: 'assets/plastic/tissue_paper_pack_soft_strong_pack_of_10/ramsan_paper_napkins_value_pack_bulk_set.jpg', alt: 'Ramsan Paper Napkins (Value Pack – Bulk Set)' }
+            ]);
+            detailGalleryAttr = ` data-detail-gallery="${encodeURIComponent(JSON.stringify(largeValuePack6Gallery))}"`;
+          }
+          if (name === 'Large Value Pack 3 Rolls') {
+            imgSrc = normalizeLegacyAssetPath('assets/plastic/premium_gradient_shield_sunglasses/premium_green_gradient_shield_sunglasses_back_side_view.png');
+            const largeValuePack3Gallery = normalizeGalleryEntries([
+              { src: 'assets/plastic/premium_gradient_shield_sunglasses/premium_green_gradient_shield_sunglasses_side_view.png', alt: 'Premium Gradient Shield Sunglasses' },
+              { src: 'assets/plastic/premium_gradient_shield_sunglasses/premium_blue_gradient_shield_sunglasses_front_view.png', alt: 'Premium Blue Gradient Shield Sunglasses Front view' },
+              { src: 'assets/plastic/premium_gradient_shield_sunglasses/premium_blue_gradient_shield_sunglasses_side_view.png', alt: 'Premium Blue Gradient Shield Sunglasses Side view' },
+              { src: 'assets/plastic/premium_gradient_shield_sunglasses/premium_blue_gradient_shield_sunglasses_back_side_view.png', alt: 'Premium Blue Gradient Shield Sunglasses Back side view' },
+              { src: 'assets/plastic/premium_gradient_shield_sunglasses/premium_green_gradient_shield_sunglasses_front_view.png', alt: 'Premium Green Gradient Shield Sunglasses Front view' },
+              { src: 'assets/plastic/premium_gradient_shield_sunglasses/premium_green_gradient_shield_sunglasses_side_view.png', alt: 'Premium Green Gradient Shield Sunglasses Side view' },
+              { src: 'assets/plastic/premium_gradient_shield_sunglasses/premium_green_gradient_shield_sunglasses_back_side_view.png', alt: 'Premium Green Gradient Shield Sunglasses Back side view' },
+              { src: 'assets/plastic/premium_gradient_shield_sunglasses/night_vision_wraparound_sunglasses_front_view.png', alt: 'Night Vision Wraparound Sunglasses Front view' },
+              { src: 'assets/plastic/premium_gradient_shield_sunglasses/night_vision_wraparound_sunglasses_back_side_view.png', alt: 'Night Vision Wraparound Sunglasses Side view' },
+              { src: 'assets/plastic/premium_gradient_shield_sunglasses/night_vision_wraparound_sunglasses_back_side_view.png', alt: 'Night Vision Wraparound Sunglasses Back side view' }
+            ]);
+            detailGalleryAttr = ` data-detail-gallery="${encodeURIComponent(JSON.stringify(largeValuePack3Gallery))}"`;
+          }
+          return `
+            <div class="product-card"${detailGalleryAttr}>
+              <div class="product-img-wrap">
+                <img src="${toSafeImageSrc(imgSrc)}" alt="${name}" />
+                ${badge}
+                <div class="product-overlay"><button class="overlay-btn">Quick View</button></div>
+              </div>
+              <div class="product-info">
+                <p class="product-category">Plastic Items</p>
+                <h3 class="product-name">${name}</h3>
+                <div class="product-footer"><div class="product-price"><span class="price-current">₹${price}</span></div><button class="btn-cart">Add to Cart</button></div>
+              </div>
+            </div>`;
+        }).join('');
+        initializeProductCards(plasticGrid);
+        applyStockStatus(plasticGrid);
+      }
+
+      initializeProductCards();
+      applyStockStatus();
+
+      // Ensure all category panels are hidden on page load
+      panels.forEach((panel) => {
+        panel.style.display = 'none';
+        panel.classList.remove('is-open');
+      });
+
+      // Ensure detail section is hidden on page load
+      if (detailSection) {
+        detailSection.style.display = 'none';
+        detailSection.classList.remove('is-open');
+      }
+
+      // Only open category if hash exists and it's not textile-products (to prevent auto-opening)
+      if (window.location.hash) {
+        const targetId = window.location.hash.replace('#', '');
+        if (document.getElementById(targetId)) {
+          openCategory(targetId);
+        }
+      }
+
+      document.addEventListener('click', (event) => {
+        const detailColorBtn = event.target.closest('.detail-color-btn');
+        if (detailColorBtn) {
+          activeDetailColor = detailColorBtn.dataset.detailColor || 'Standard';
+          if (detailColorValue) detailColorValue.textContent = activeDetailColor;
+          detailColors?.querySelectorAll('.detail-color-btn').forEach((button) => {
+            button.classList.toggle('is-active', button === detailColorBtn);
+          });
+          return;
+        }
+
+        const detailQtyBtn = event.target.closest('.detail-qty-btn');
+        if (detailQtyBtn) {
+          const currentQty = Number(detailQtyNumber?.textContent || 1);
+          const nextQty = detailQtyBtn.dataset.detailQty === 'increase'
+            ? currentQty + 1
+            : Math.max(1, currentQty - 1);
+          if (detailQtyNumber) detailQtyNumber.textContent = String(nextQty);
+          if (detailQtyValue) detailQtyValue.textContent = `${nextQty} unit${nextQty === 1 ? '' : 's'}`;
+          if (activeDetailCard) {
+            const cardQty = activeDetailCard.querySelector('.catalog-qty-val');
+            if (cardQty) cardQty.textContent = String(nextQty);
+          }
+          return;
+        }
+
+        const overlayBtn = event.target.closest('.overlay-btn');
+        if (overlayBtn) {
+          const productCard = overlayBtn.closest('.product-card');
+          if (productCard) {
+            openProductDetail(productCard);
+          }
+          return;
+        }
+
+        const detailThumbBtn = event.target.closest('.detail-thumb');
+        if (detailThumbBtn) {
+          activeDetailGalleryIndex = Number(detailThumbBtn.dataset.detailThumb || 0);
+          updateDetailGalleryImage();
+          return;
+        }
+
+        if (detailAddCart && event.target === detailAddCart && activeDetailCard) {
+          const addButton = activeDetailCard.querySelector('.btn-cart');
+          if (addButton && !addButton.disabled) addButton.click();
+        }
+      });
+
+      // --- Search Suggestion Logic ---
+      const searchInputs = document.querySelectorAll('.search-input');
+      searchInputs.forEach(input => {
+        const wrap = input.closest('.search-wrap') || input.closest('.mobile-search');
+        const suggestionsDiv = wrap.querySelector('.search-suggestions');
+
+        input.addEventListener('input', () => {
+          const query = input.value.trim().toLowerCase();
+          if (query.length < 1) {
+            suggestionsDiv.classList.remove('is-visible');
+            return;
+          }
+
+          // Collect products from the DOM to ensure we get dynamically created ones
+          const products = Array.from(document.querySelectorAll('.product-card')).map(card => ({
+            name: card.querySelector('.product-name')?.textContent.trim() || '',
+            category: card.querySelector('.product-category')?.textContent.trim() || '',
+            element: card
+          }));
+
+          // Remove duplicates based on name
+          const uniqueProducts = products.filter((v, i, a) => a.findIndex(t => t.name === v.name) === i);
+          
+          const matches = uniqueProducts
+            .filter(p => p.name.toLowerCase().includes(query) || p.category.toLowerCase().includes(query))
+            .slice(0, 6);
+
+          if (matches.length > 0) {
+            suggestionsDiv.innerHTML = matches.map(p => `
+              <div class="suggestion-item" data-product-name="${p.name}">
+                <span class="suggestion-name">${p.name}</span>
+                <span class="suggestion-cat">${p.category}</span>
+              </div>
+            `).join('');
+            suggestionsDiv.classList.add('is-visible');
+          } else {
+            suggestionsDiv.classList.remove('is-visible');
+          }
+        });
+
+        suggestionsDiv.addEventListener('click', (e) => {
+          const item = e.target.closest('.suggestion-item');
+          if (item) {
+            const selectedName = item.dataset.productName;
+            input.value = selectedName;
+            suggestionsDiv.classList.remove('is-visible');
+            
+            // Find the specific product card and scroll to it
+            const allCards = Array.from(document.querySelectorAll('.product-card'));
+            const targetCard = allCards.find(card => card.querySelector('.product-name').textContent.trim() === selectedName);
+            if (targetCard) {
+              const panel = targetCard.closest('.category-panel');
+              if (panel) openCategory(panel.id);
+              targetCard.scrollIntoView({ behavior: 'smooth', block: 'center' });
+              
+              // Add a temporary highlight effect
+              targetCard.classList.add('highlight-search');
+              setTimeout(() => targetCard.classList.remove('highlight-search'), 2000);
+            }
+          }
+        });
+      });
+
+      document.addEventListener('click', (e) => {
+        if (!e.target.closest('.search-wrap') && !e.target.closest('.mobile-search')) {
+          document.querySelectorAll('.search-suggestions').forEach(s => s.classList.remove('is-visible'));
+        }
+      });
+    })();
+  </script>
+
+  <script>
+    (function () {
+      const cartItemsEl = document.querySelector('.cart-items');
+      const cartSummary = document.querySelector('.cart-summary');
+      const cartBadgeEls = document.querySelectorAll('.cart-badge');
+      const reviewCard = null;
+      const couponInput = null;
+      const couponBtn = null;
+      const placeOrderBtn = null;
+      const checkoutFormInputs = [];
+      let cart = [];
+      let activeCoupon = null;
+
+      function formatCurrency(value) {
+        return `₹${value.toLocaleString('en-IN')}`;
+      }
+
+      function getProductData(button) {
+        const card = button.closest('.product-card');
+        if (!card) return null;
+        if (card.querySelector('.product-stock.stock-out')) return null;
+        const image = card.querySelector('.product-img-wrap img');
+        const category = card.querySelector('.product-category');
+        const name = card.querySelector('.product-name');
+        const qtyEl = card.querySelector('.catalog-qty-val');
+        if (!image || !category || !name) return null;
+
+        return {
+          id: `${category.textContent.trim()}::${name.textContent.trim()}`,
+          image: image.getAttribute('src'),
+          alt: image.getAttribute('alt') || name.textContent.trim(),
+          category: category.textContent.trim(),
+          name: name.textContent.trim(),
+          qty: Number(qtyEl?.textContent || 1)
+        };
+      }
+
+      function renderCart() {
+        const itemCount = cart.reduce((sum, item) => sum + item.qty, 0);
+        const subtotal = 0;
+        const shipping = 0;
+        const discount = 0;
+        const total = 0;
+
+        cartBadgeEls.forEach((badge) => {
+          badge.textContent = String(itemCount);
+        });
+
+        if (cart.length === 0) {
+          cartItemsEl.innerHTML = `
+            <div class="cart-item">
+              <div class="cart-item-info">
+                <p class="cart-item-cat">Cart</p>
+                <h4 class="cart-item-name">Your shopping cart is empty</h4>
+                <p class="cart-item-price">Click any product's Add to Cart button to add quantities here.</p>
+              </div>
+            </div>`;
+        } else {
+          cartItemsEl.innerHTML = cart.map((item) => `
+            <div class="cart-item" data-cart-id="${item.id}">
+              <img src="${item.image}" alt="${item.alt}" class="cart-item-img" />
+              <div class="cart-item-info">
+                <p class="cart-item-cat">${item.category}</p>
+                <h4 class="cart-item-name">${item.name}</h4>
+                <p class="cart-item-price">Selected quantity: ${item.qty}</p>
+              </div>
+              <div class="cart-item-controls">
+                <div class="qty-box">
+                  <button class="qty-btn" data-qty="decrease">−</button>
+                  <span class="qty-val">${item.qty}</span>
+                  <button class="qty-btn" data-qty="increase">+</button>
+                </div>
+                <button class="remove-btn" data-remove="true">✕ Remove</button>
+              </div>
+            </div>`).join('');
+        }
+
+        const summaryRows = cartSummary.querySelectorAll('.summary-row');
+        summaryRows[0].children[0].textContent = 'Selected Items';
+        summaryRows[0].children[1].textContent = String(itemCount);
+        summaryRows[1].children[1].textContent = itemCount > 0 ? 'Ready to Enquire' : 'Waiting for selection';
+        summaryRows[2].children[1].textContent = `− ${formatCurrency(discount)}`;
+        cartSummary.querySelector('.summary-total').children[1].textContent = itemCount > 0 ? 'Contact Sales' : 'Add products';
+        summaryRows[2].children[1].textContent = itemCount > 0 ? 'Available on request' : 'Not requested yet';
+
+        const couponMessage = null;
+        if (cartSummary.querySelector('.cart-helper-text')) cartSummary.querySelector('.cart-helper-text').textContent = itemCount > 0 ? `You currently have ${itemCount} selected item${itemCount === 1 ? '' : 's'} ready to share with the sales team.` : 'Add products to your cart and share the selected quantities with the sales team for pricing and availability.';
+
+        const reviewItems = cart.length === 0
+          ? '<p class="cart-helper-text">No products in cart yet.</p>'
+          : cart.map((item) => `
+              <div class="review-item">
+                <img src="${item.image}" alt="${item.alt}" />
+                <div>
+                  <p class="review-item-name">${item.name}</p>
+                  <p class="review-item-meta">Qty: ${item.qty}</p>
+                </div>
+                <p class="review-item-price">${formatCurrency(item.price * item.qty)}</p>
+              </div>`).join('');
+
+        if (reviewCard) reviewCard.innerHTML = `
+          <h3 class="form-card-title">Order Review</h3>
+          ${reviewItems}
+          <div class="summary-divider"></div>
+          <div class="summary-row"><span>Subtotal</span><span>${formatCurrency(subtotal)}</span></div>
+          <div class="summary-row"><span>Discount</span><span class="text-red">− ${formatCurrency(discount)}</span></div>
+          <div class="summary-row"><span>Shipping</span><span class="text-green">${shipping === 0 ? 'Free' : formatCurrency(shipping)}</span></div>
+          <div class="summary-divider"></div>
+          <div class="summary-row summary-total"><span>Total</span><span>${formatCurrency(total)}</span></div>`;
+      }
+
+      document.addEventListener('click', (event) => {
+        const catalogueQtyBtn = event.target.closest('.catalog-qty-btn');
+        if (catalogueQtyBtn) {
+          const qtyWrap = catalogueQtyBtn.closest('.catalog-qty');
+          const qtyVal = qtyWrap?.querySelector('.catalog-qty-val');
+          if (!qtyVal) return;
+          const currentQty = Number(qtyVal.textContent) || 1;
+          const nextQty = catalogueQtyBtn.dataset.catalogQty === 'increase'
+            ? currentQty + 1
+            : Math.max(1, currentQty - 1);
+          qtyVal.textContent = String(nextQty);
+          return;
+        }
+
+        const productCard = event.target.closest('.product-card');
+        if (
+          productCard &&
+          !event.target.closest('.btn-cart') &&
+          !event.target.closest('.overlay-btn') &&
+          !event.target.closest('.catalog-qty-btn')
+        ) {
+          if (typeof window.openProductDetail === 'function') {
+            window.openProductDetail(productCard);
+          }
+          return;
+        }
+
+        const addBtn = event.target.closest('.btn-cart');
+        if (addBtn) {
+          const product = getProductData(addBtn);
+          if (product) {
+            const existing = cart.find((item) => item.id === product.id);
+            if (existing) existing.qty += product.qty;
+            else cart.push(product);
+            renderCart();
+          }
+          return;
+        }
+
+        const quickViewBtn = event.target.closest('.overlay-btn');
+        if (quickViewBtn) {
+          const card = quickViewBtn.closest('.product-card');
+          if (card && typeof window.openProductDetail === 'function') {
+            window.openProductDetail(card);
+          }
+          return;
+        }
+
+        const qtyBtn = event.target.closest('.qty-btn');
+        if (qtyBtn) {
+          const cartItem = qtyBtn.closest('.cart-item');
+          const item = cart.find((entry) => entry.id === cartItem?.dataset.cartId);
+          if (!item) return;
+          item.qty += qtyBtn.dataset.qty === 'increase' ? 1 : -1;
+          if (item.qty <= 0) cart = cart.filter((entry) => entry.id !== item.id);
+          renderCart();
+          return;
+        }
+
+        const removeBtn = event.target.closest('.remove-btn');
+        if (removeBtn) {
+          const cartItem = removeBtn.closest('.cart-item');
+          cart = cart.filter((entry) => entry.id !== cartItem?.dataset.cartId);
+          renderCart();
+        }
+      });
+
+      if (couponBtn && couponInput) {
+        couponBtn.addEventListener('click', () => {
+          const code = couponInput.value.trim().toUpperCase();
+          activeCoupon = ['SAVE10', 'SAVE500'].includes(code) ? code : null;
+          renderCart();
+        });
+      }
+
+      if (placeOrderBtn) {
+        placeOrderBtn.addEventListener('click', (event) => {
+          event.preventDefault();
+          if (!cart.length) {
+            alert('Your cart is empty. Add at least one product before placing the order.');
+            return;
+          }
+
+          const missingInput = Array.from(checkoutFormInputs).find((input) => !input.value.trim());
+          if (missingInput) {
+            missingInput.focus();
+            alert('Please complete all checkout details before placing the order.');
+            return;
+          }
+
+          alert(`Order placed successfully for ${cart.reduce((sum, item) => sum + item.qty, 0)} item(s).`);
+          cart = [];
+          activeCoupon = null;
+          if (couponInput) couponInput.value = '';
+          renderCart();
+        });
+      }
+
+      renderCart();
+    })();
+  </script>
+  <script id="scroll-active">
+const sections = document.querySelectorAll("section");
+const navLinks = document.querySelectorAll(".nav-link");
+
+window.addEventListener("scroll", () => {
+    let current = "";
+
+    sections.forEach(section => {
+        const sectionTop = section.offsetTop - 100;
+        const sectionHeight = section.clientHeight;
+
+        if (scrollY >= sectionTop) {
+            current = section.getAttribute("id");
+        }
+    });
+
+    navLinks.forEach(link => {
+        link.classList.remove("active");
+
+        if (link.getAttribute("href") === "#" + current) {
+            link.classList.add("active");
+        }
+    });
+});
+</script>
+</body>
+</html>
